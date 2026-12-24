@@ -75,20 +75,41 @@ msgstr "Aplikatu"
 msgid "APT Repositories"
 msgstr "APT biltegiak"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "Galdetu"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "Itzuli kategorietara"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "Arakatu"
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "Utzi"
 
 msgid "Case insensitive"
 msgstr "Maiuskulak eta minuskulak bereizi gabe"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "Zentratu leiho berriak"
@@ -102,6 +123,9 @@ msgstr "Egoera aldaketa"
 msgid "Chassis fan"
 msgstr "Kaxaren haizagailua"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "Garbitu"
 
@@ -110,6 +134,9 @@ msgstr "Klik"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "Egin klik muntatutako partizio batean panelean erakusteko."
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "Itxi"
@@ -129,8 +156,17 @@ msgstr "Konparazioa"
 msgid "Components"
 msgstr "Osagaiak"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "Jarraitu"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "PUZ"
@@ -159,6 +195,12 @@ msgstr "PUZaren erabileraren abisua (%)"
 msgid "Crash Reports"
 msgstr "Erroren informeak"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "Iluna"
 
@@ -186,6 +228,9 @@ msgstr "Mahaigainaren atzeko planoaren modua"
 msgid "Desktop Settings"
 msgstr "Mahaigainaren ezarpenak"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "Karpeta"
 
@@ -201,6 +246,9 @@ msgstr "Diskoaren irakurketa / idazketa"
 msgid "Disk usage alert (%)"
 msgstr "Diskoaren erabileraren abisua (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "Distribución: {}"
 
@@ -212,6 +260,9 @@ msgstr "Deskargatu"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "Deskarga: {}/s  Guztira: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "Laneko area dinamikoak"
@@ -227,6 +278,9 @@ msgstr "Editatu biltegia"
 
 msgid "Edit Startup Application"
 msgstr "Editatu abioko aplikazioa"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "Hutsik daudenak soilik"
@@ -249,6 +303,12 @@ msgstr "Berdin (=)"
 msgid "Exactly (=)"
 msgstr "Zehazki (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "HAIZAGAILUAK"
 
@@ -267,6 +327,9 @@ msgstr "Fitxategi-sistemak"
 msgid "Filter by name, user or PID"
 msgstr "Iragazi izenaren, erabiltzailearen edo PIDaren arabera"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "Fokatze-modua"
 
@@ -275,6 +338,9 @@ msgstr "Orokorra"
 
 msgid "Generic name"
 msgstr "Izen generikoa"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "Handiagoa (>)"
 msgid "Group"
 msgstr "Taldea"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "PUZ erabilpen handia"
 
@@ -308,6 +380,9 @@ msgstr "GPUaren erabilera handia"
 
 msgid "High Memory Usage"
 msgstr "UMemoria erabilpen handia"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "Ostalari-izena"
@@ -324,6 +399,9 @@ msgstr "Ostalariak"
 msgid "Hot"
 msgstr "Beroa"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "Ikonoa"
 
@@ -333,8 +411,20 @@ msgstr "Ikonoak eta testua"
 msgid "Icons only"
 msgstr "Ikonoak soilik"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "Instalatu zenity edo kdialog arakatzeko, edo idatzi karpetaren bidea."
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "Alderantzikatu bat etortzea"
@@ -351,6 +441,12 @@ msgstr "Jarraitu sistemaren erretiluan"
 msgid "Kernel Release: {}"
 msgstr "Kernel bertsioa: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "Hizkuntza"
 
@@ -360,11 +456,26 @@ msgstr "Argia"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Linux sistemaren optimizatzailea eta monitorea — Stacer-en Rust bertsioa. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "Blokeo-pantailaren atzeko planoaren modua"
 
 msgid "Lower"
 msgstr "Azpian"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "Maximizatu"
@@ -375,11 +486,20 @@ msgstr "Maximiztu horizontalki"
 msgid "Maximize Vertically"
 msgstr "Maximizatu bertikalki"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "Mem."
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "MEMORIA"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "Memoriaren historia"
@@ -393,6 +513,9 @@ msgstr "Memoria: {} / {}"
 msgid "Menu"
 msgstr "Menua"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "Erdiko haizagailua"
 
@@ -402,8 +525,17 @@ msgstr "Minimizatu"
 msgid "Minutes"
 msgstr "Minutuak"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "Aldatua"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "Sagua"
@@ -431,6 +563,12 @@ msgstr "Abioko aplikazio berria"
 
 msgid "Nice"
 msgstr "Prioritatea"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "Ez da paketerik aurkitu."
@@ -492,14 +630,29 @@ msgstr "Paketeen cachea"
 msgid "Packages ({})"
 msgstr "Paketeak ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "Bidea"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "Baimenak"
 
 msgid "Platform: {}"
 msgstr "Plataforma: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "Prozesua"
@@ -519,14 +672,29 @@ msgstr "Irten"
 msgid "Raise windows on click"
 msgstr "Igo leihoa klik egitean"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "Irakurketa: {}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "Freskatu {} segundoro"
 
 msgid "Regular expression"
 msgstr "Adierazpen erregularra"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "Kendu"
@@ -558,8 +726,14 @@ msgstr "Egoiliarra"
 msgid "Resources"
 msgstr "Baliabideak"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "Exekutatzen"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "Gorde"
@@ -600,6 +774,9 @@ msgstr "Ez hautatu ezer"
 msgid "Select the search directory."
 msgstr "Hautatu bilaketa-karpeta."
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "Zerbitzua"
 
@@ -639,14 +816,26 @@ msgstr "Tamaina"
 msgid "Sleeping"
 msgstr "Lo"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "Zaindu gabea"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "Txikiagoa (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Snap paketeak ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "Iturburu-kodea"
@@ -656,6 +845,12 @@ msgstr "ez da biltegiaren sarrera aurkitu"
 
 msgid "Spanned"
 msgstr "Hedatua"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "Abiaraztean"
@@ -717,6 +912,9 @@ msgstr "Eskaneatu sistema"
 msgid "System Services"
 msgstr "Sistemaren zerbitzuak"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "TENPERATURAK"
 
@@ -732,14 +930,29 @@ msgstr "GPUaren erabilerak %{} gainditu du."
 msgid "The amount of memory used is over {}%."
 msgstr "Erabilitako memoria {}% baino handiagoa da."
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "IP helbidea eta ostalari-izena derrigorrezkoak dira."
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "Gaia"
 
 msgid "Time"
 msgstr "Denbora"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "Klik bikoitza titulu-barran"
@@ -749,6 +962,12 @@ msgstr "Erdiko klika titulu-barran"
 
 msgid "Title bar right click"
 msgstr "Eskuineko klika titulu-barran"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "Guztira {} · hautatuta {}"
@@ -768,6 +987,9 @@ msgstr "Motak"
 msgid "Types, URI and suites are required."
 msgstr "Motak, URIa eta suiteak derrigorrezkoak dira."
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "Desinstalatu hautatuak ({})"
 
@@ -779,6 +1001,12 @@ msgstr "{} pakete desinstalatzen…"
 
 msgid "Unit"
 msgstr "Unitatea"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "Gorde gabeko aldaketak"
@@ -792,14 +1020,29 @@ msgstr "Karga: {}/s Totala: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "Erabiltzailea"
 
 msgid "Very hot"
 msgstr "Oso beroa"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "Birtuala"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "Horma-papera"
@@ -819,8 +1062,14 @@ msgstr "Barruan (<)"
 msgid "Write: {}/s"
 msgstr "Idazketa: {}/s"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "Handitua"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} libre)"
@@ -843,8 +1092,14 @@ msgstr "{} aurkitu dira"
 msgid "{} found, showing {}"
 msgstr "{} aurkitu dira, {} erakusten"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "{} minutuko batezbestekoa: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "Beste {} pakete zure hautapenaren menpe daude eta haiek ere kenduko dira."
@@ -854,6 +1109,9 @@ msgstr "{} zakarrontzira bota da."
 
 msgid "{} package(s) removed."
 msgstr "{} pakete kendu dira."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "{} abiarazi da."

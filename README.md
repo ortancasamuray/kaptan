@@ -12,7 +12,7 @@ Download: [GitHub releases](https://github.com/ortancasamuray/kaptan/releases)
 
 | Page | What it does |
 |---|---|
-| Dashboard | CPU, memory, disk and GPU gauges, network speed, fan speeds, system info, CPU and GPU temperature gauges (cold / hot / very hot zones) |
+| Dashboard | CPU, memory, disk and GPU gauges, network speed, fan speeds, system info, CPU and GPU temperature gauges (cold / hot / very hot zones). Clicking a gauge opens hardware details: processor, mainboard, memory modules, graphics cards, disk health, hours in use and serial numbers |
 | Resources | 60-second history charts: per-core CPU, load averages, memory/swap, GPU/VRAM, network, disk I/O; file system usage |
 | Processes | Sortable, filterable process list; end a process (falls back to `pkexec`) |
 | Startup Apps | Enable, disable, add, edit and delete `~/.config/autostart` entries |

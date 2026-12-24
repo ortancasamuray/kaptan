@@ -75,20 +75,41 @@ msgstr "പ്രയോഗിക്കുക"
 msgid "APT Repositories"
 msgstr "APT ശേഖരങ്ങൾ"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "ചോദിക്കുക"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "വിഭാഗങ്ങളിലേക്ക് മടങ്ങുക"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "ബ്രൗസ് ചെയ്യുക"
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "റദ്ദാക്കുക"
 
 msgid "Case insensitive"
 msgstr "അക്ഷര വലുപ്പം അവഗണിക്കുക"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "പുതിയ ജാലകങ്ങൾ മധ്യത്തിലാക്കുക"
@@ -102,6 +123,9 @@ msgstr "നില മാറ്റം"
 msgid "Chassis fan"
 msgstr "കേസ് ഫാൻ"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "വൃത്തിയാക്കുക"
 
@@ -110,6 +134,9 @@ msgstr "ക്ലിക്ക്"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "ഡാഷ്‌ബോർഡിൽ കാണിക്കാൻ മൗണ്ട് ചെയ്ത ഒരു പാർട്ടീഷനിൽ ക്ലിക്ക് ചെയ്യുക."
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "അടയ്ക്കുക"
@@ -129,8 +156,17 @@ msgstr "താരതമ്യം"
 msgid "Components"
 msgstr "ഘടകങ്ങള്‍"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "തുടരുക"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "സി പി യു"
@@ -159,6 +195,12 @@ msgstr "CPU ഉപയോഗ മുന്നറിയിപ്പ് (%)"
 msgid "Crash Reports"
 msgstr "ക്രാഷ് റിപ്പോർട്ടുകൾ"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "ഇരുണ്ട"
 
@@ -186,6 +228,9 @@ msgstr "ഡെസ്ക്ടോപ്പ് പശ്ചാത്തല രീ�
 msgid "Desktop Settings"
 msgstr "ഡെസ്ക്ടോപ്പ് ക്രമീകരണങ്ങൾ"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "ഫോൾഡർ"
 
@@ -201,6 +246,9 @@ msgstr "ഡിസ്ക് വായന / എഴുത്ത്"
 msgid "Disk usage alert (%)"
 msgstr "ഡിസ്ക് ഉപയോഗ മുന്നറിയിപ്പ് (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "വിതരണം: {}"
 
@@ -212,6 +260,9 @@ msgstr "ഡൌൺലോഡ്"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "ഡൗൺലോഡ്: {}/s  ആകെ: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "ഡൈനാമിക് വർക്ക്‌സ്പേസുകൾ"
@@ -227,6 +278,9 @@ msgstr "ശേഖരം തിരുത്തുക"
 
 msgid "Edit Startup Application"
 msgstr "സ്റ്റാർട്ടപ്പ് ആപ്ലിക്കേഷൻ തിരുത്തുക"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "ശൂന്യമായവ മാത്രം"
@@ -249,6 +303,12 @@ msgstr "തുല്യം (=)"
 msgid "Exactly (=)"
 msgstr "കൃത്യമായി (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "ഫാനുകൾ"
 
@@ -267,6 +327,9 @@ msgstr "ഫയൽ സിസ്റ്റങ്ങൾ"
 msgid "Filter by name, user or PID"
 msgstr "പേര്, ഉപയോക്താവ് അല്ലെങ്കിൽ PID അനുസരിച്ച് അരിക്കുക"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "ഫോക്കസ് രീതി"
 
@@ -275,6 +338,9 @@ msgstr "പൊതുവായത്"
 
 msgid "Generic name"
 msgstr "പൊതുനാമം"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "വലുത് (>)"
 msgid "Group"
 msgstr "കൂട്ടം"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "ഉയർന്ന സിപിയു ഉപയോഗം"
 
@@ -308,6 +380,9 @@ msgstr "ഉയർന്ന GPU ഉപയോഗം"
 
 msgid "High Memory Usage"
 msgstr "ഉയർന്ന മെമ്മറി ഉപയോഗം"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "ഹോസ്റ്റ് നാമം"
@@ -324,6 +399,9 @@ msgstr "ഹോസ്റ്റുകൾ"
 msgid "Hot"
 msgstr "ചൂട്"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "ഐക്കൺ"
 
@@ -333,8 +411,20 @@ msgstr "ഐക്കണുകളും വാചകവും"
 msgid "Icons only"
 msgstr "ഐക്കണുകൾ മാത്രം"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "ബ്രൗസ് ചെയ്യാൻ zenity അല്ലെങ്കിൽ kdialog ഇൻസ്റ്റാൾ ചെയ്യുക, അല്ലെങ്കിൽ ഫോൾഡർ പാത ടൈപ്പ് ചെയ്യുക."
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "പൊരുത്തം വിപരീതമാക്കുക"
@@ -351,6 +441,12 @@ msgstr "സിസ്റ്റം ട്രേയിൽ പ്രവർത്ത�
 msgid "Kernel Release: {}"
 msgstr "കേർണൽ റിലീസ്: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "ഭാഷ"
 
@@ -360,11 +456,26 @@ msgstr "തെളിഞ്ഞ"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Linux സിസ്റ്റം ഒപ്റ്റിമൈസറും മോണിറ്ററും — Stacer-ന്റെ Rust പതിപ്പ്. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "ലോക്ക് സ്ക്രീൻ പശ്ചാത്തല രീതി"
 
 msgid "Lower"
 msgstr "പിന്നിലേക്ക് മാറ്റുക"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "വലുതാക്കുക"
@@ -375,11 +486,20 @@ msgstr "തിരശ്ചീനമായി വലുതാക്കുക"
 msgid "Maximize Vertically"
 msgstr "ലംബമായി വലുതാക്കുക"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "മെമ്മറി"
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "മെമ്മറി"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "മെമ്മറി ചരിത്രം"
@@ -393,6 +513,9 @@ msgstr "മെമ്മറി: {} / {}"
 msgid "Menu"
 msgstr "മെനു"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "മധ്യ ഫാൻ"
 
@@ -402,8 +525,17 @@ msgstr "ചെറുതാക്കുക"
 msgid "Minutes"
 msgstr "മിനിറ്റുകൾ"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "മാറ്റം വരുത്തിയത്"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "മൗസ്"
@@ -431,6 +563,12 @@ msgstr "പുതിയ സ്റ്റാർട്ടപ്പ് ആപ്ല�
 
 msgid "Nice"
 msgstr "മുൻഗണന"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "പാക്കേജുകളൊന്നും കണ്ടെത്തിയില്ല."
@@ -492,14 +630,29 @@ msgstr "പാക്കേജ് കാഷെകൾ"
 msgid "Packages ({})"
 msgstr "പാക്കേജുകൾ ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "പാത"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "അനുമതികൾ"
 
 msgid "Platform: {}"
 msgstr "പ്ലാറ്റഫോം: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "പ്രക്രിയ"
@@ -519,14 +672,29 @@ msgstr "പുറത്ത് കടക്കുക"
 msgid "Raise windows on click"
 msgstr "ക്ലിക്ക് ചെയ്യുമ്പോൾ ജാലകം മുന്നിലേക്ക് കൊണ്ടുവരിക"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "വായന: {}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "ഓരോ {} സെക്കൻഡിലും പുതുക്കുക"
 
 msgid "Regular expression"
 msgstr "റെഗുലർ എക്സ്പ്രഷൻ"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "നീക്കം ചെയ്യുക"
@@ -558,8 +726,14 @@ msgstr "റെസിഡന്റ്"
 msgid "Resources"
 msgstr "വിഭവങ്ങൾ"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "പ്രവർത്തിക്കുന്നു"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "സൂക്ഷിക്കുക"
@@ -600,6 +774,9 @@ msgstr "ഒന്നും തിരഞ്ഞെടുക്കരുത്"
 msgid "Select the search directory."
 msgstr "തിരയൽ ഫോൾഡർ തിരഞ്ഞെടുക്കുക."
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "സേവനം"
 
@@ -639,14 +816,26 @@ msgstr "വലിപ്പം"
 msgid "Sleeping"
 msgstr "നിദ്രയിൽ"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "അയഞ്ഞ"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "ചെറുത് (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Snap പാക്കേജുകൾ ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "സോഴ്സ് കോഡ്"
@@ -656,6 +845,12 @@ msgstr "ശേഖര എൻട്രി കണ്ടെത്തിയില്�
 
 msgid "Spanned"
 msgstr "വ്യാപിച്ചത്"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "ബൂട്ടിൽ ആരംഭിക്കുക"
@@ -717,6 +912,9 @@ msgstr "സിസ്റ്റം സ്കാൻ ചെയ്യുക"
 msgid "System Services"
 msgstr "സിസ്റ്റം സേവനങ്ങൾ"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "താപനിലകൾ"
 
@@ -732,14 +930,29 @@ msgstr "GPU ഉപയോഗം {}% കവിഞ്ഞു."
 msgid "The amount of memory used is over {}%."
 msgstr "ഉപയോഗിച്ച മെമ്മറി {}%.-ത്തിലധികമാണ്."
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "IP വിലാസവും ഹോസ്റ്റ് നാമവും ആവശ്യമാണ്."
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "തീം"
 
 msgid "Time"
 msgstr "സമയം"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "ടൈറ്റിൽ ബാറിൽ ഇരട്ട ക്ലിക്ക്"
@@ -749,6 +962,12 @@ msgstr "ടൈറ്റിൽ ബാറിൽ മധ്യ ക്ലിക്ക
 
 msgid "Title bar right click"
 msgstr "ടൈറ്റിൽ ബാറിൽ വലത് ക്ലിക്ക്"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "ആകെ {} · തിരഞ്ഞെടുത്തത് {}"
@@ -768,6 +987,9 @@ msgstr "തരങ്ങൾ"
 msgid "Types, URI and suites are required."
 msgstr "തരങ്ങൾ, URI, സ്യൂട്ടുകൾ എന്നിവ ആവശ്യമാണ്."
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "തിരഞ്ഞെടുത്തവ അൺഇൻസ്റ്റാൾ ചെയ്യുക ({})"
 
@@ -779,6 +1001,12 @@ msgstr "{} പാക്കേജ് അൺഇൻസ്റ്റാൾ ചെയ�
 
 msgid "Unit"
 msgstr "യൂണിറ്റ്"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "സംരക്ഷിക്കാത്ത മാറ്റങ്ങൾ"
@@ -792,14 +1020,29 @@ msgstr "അപ്‌ലോഡ് : {}/s മൊത്തം : {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "ഉപയോക്താവ്"
 
 msgid "Very hot"
 msgstr "അമിത ചൂട്"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "വെർച്വൽ"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "പശ്ചാത്തല ചിത്രം"
@@ -819,8 +1062,14 @@ msgstr "ഉള്ളിൽ (<)"
 msgid "Write: {}/s"
 msgstr "എഴുത്ത്: {}/s"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "വലുതാക്കിയത്"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} ശൂന്യം)"
@@ -843,8 +1092,14 @@ msgstr "{} കണ്ടെത്തി"
 msgid "{} found, showing {}"
 msgstr "{} കണ്ടെത്തി, {} കാണിക്കുന്നു"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "{} മിനിറ്റ് ശരാശരി: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "മറ്റ് {} പാക്കേജുകൾ നിങ്ങളുടെ തിരഞ്ഞെടുപ്പിനെ ആശ്രയിക്കുന്നു, അവയും നീക്കം ചെയ്യപ്പെടും."
@@ -854,6 +1109,9 @@ msgstr "{} ട്രാഷിലേക്ക് നീക്കി."
 
 msgid "{} package(s) removed."
 msgstr "{} പാക്കേജ് നീക്കം ചെയ്തു."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "{} ആരംഭിച്ചു."

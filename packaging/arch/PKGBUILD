@@ -13,6 +13,7 @@ depends=('gcc-libs' 'glibc' 'fontconfig' 'freetype2' 'libx11' 'libxcursor' 'libx
          'libxkbcommon-x11' 'libglvnd' 'procps-ng' 'systemd')
 makedepends=('cargo')
 optdepends=('polkit: privileged actions (pkexec)'
+            'smartmontools: health data of USB disks'
             'libnotify: desktop notifications (notify-send)'
             'wayland: native Wayland backend'
             'zenity: file dialogs'

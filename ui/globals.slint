@@ -30,6 +30,23 @@ export struct DiskRow {
     mount: string,     // selectable mount point, "" if none
     selected: bool,    // shown on the dashboard gauge
     depth: int,
+    health: string,    // of a physical disk, "" if unknown
+    health-level: int, // see HwRow.level
+}
+
+// One value in the hardware details dialog
+export struct HwRow {
+    label: string,
+    value: string,
+    level: int,     // 0 plain, 1 good, 2 caution, 3 bad
+}
+
+export struct HwSection {
+    title: string,
+    subtitle: string,
+    note: string,
+    smart-dev: string, // disk with a "read health data" button, "" if none
+    rows: [HwRow],
 }
 
 export struct TempItem {
@@ -74,6 +91,16 @@ export global Dashboard {
     in property <[DiskRow]> disk-rows;
     callback open-disks();
     callback select-disk(string); // mount point to show on the gauge
+    // hardware details dialog (click on a gauge)
+    in-out property <bool> hw-open;
+    in-out property <string> hw-tab; // cpu, memory, disk, gpu
+    in property <bool> hw-loading;
+    in property <[HwSection]> hw-sections;
+    in-out property <string> hw-message;
+    in property <bool> hw-smart-busy;
+    callback open-hw(string);
+    callback refresh-hw();
+    callback read-smart(string);
 }
 
 

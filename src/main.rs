@@ -58,6 +58,7 @@ fn main() -> Result<(), slint::PlatformError> {
 
     let monitor = pages::monitor::setup(&ui, &settings);
     pages::disks::setup(&ui);
+    pages::hardware::setup(&ui);
     pages::processes::setup(&ui);
     pages::startup::setup(&ui);
     pages::services::setup(&ui);

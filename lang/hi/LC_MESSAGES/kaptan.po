@@ -75,20 +75,41 @@ msgstr "लागू करें"
 msgid "APT Repositories"
 msgstr "APT रिपॉज़िटरी"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "पूछें"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "श्रेणियों पर वापस जाएँ"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "ब्राउज़ करें"
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "रद्द करें"
 
 msgid "Case insensitive"
 msgstr "अक्षर का आकार अनदेखा करें"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "नई विंडो को बीच में रखें"
@@ -102,6 +123,9 @@ msgstr "स्थिति बदली"
 msgid "Chassis fan"
 msgstr "केस फ़ैन"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "साफ़ करें"
 
@@ -110,6 +134,9 @@ msgstr "क्लिक"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "डैशबोर्ड पर दिखाने के लिए किसी माउंट किए गए विभाजन पर क्लिक करें।"
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "बंद करें"
@@ -129,8 +156,17 @@ msgstr "तुलना"
 msgid "Components"
 msgstr "घटक"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "जारी रखें"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "CPU"
@@ -159,6 +195,12 @@ msgstr "CPU उपयोग चेतावनी (%)"
 msgid "Crash Reports"
 msgstr "क्रैश रिपोर्ट"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "गहरा"
 
@@ -186,6 +228,9 @@ msgstr "डेस्कटॉप पृष्ठभूमि मोड"
 msgid "Desktop Settings"
 msgstr "डेस्कटॉप सेटिंग्स"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "फ़ोल्डर"
 
@@ -201,6 +246,9 @@ msgstr "डिस्क पढ़ना / लिखना"
 msgid "Disk usage alert (%)"
 msgstr "डिस्क उपयोग चेतावनी (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "वितरण: {}"
 
@@ -212,6 +260,9 @@ msgstr "डाउनलोड"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "डाउनलोड: {}/s  कुल: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "डायनेमिक कार्यस्थान"
@@ -227,6 +278,9 @@ msgstr "रिपॉज़िटरी संपादित करें"
 
 msgid "Edit Startup Application"
 msgstr "स्टार्टअप अनुप्रयोग संपादित करें"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "केवल खाली"
@@ -249,6 +303,12 @@ msgstr "बराबर (=)"
 msgid "Exactly (=)"
 msgstr "ठीक (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "फ़ैन"
 
@@ -267,6 +327,9 @@ msgstr "फ़ाइल सिस्टम"
 msgid "Filter by name, user or PID"
 msgstr "नाम, उपयोगकर्ता या PID से छाँटें"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "फ़ोकस मोड"
 
@@ -275,6 +338,9 @@ msgstr "सामान्य"
 
 msgid "Generic name"
 msgstr "सामान्य नाम"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "बड़ा (>)"
 msgid "Group"
 msgstr "समूह"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "उच्च CPU उपयोग"
 
@@ -308,6 +380,9 @@ msgstr "उच्च GPU उपयोग"
 
 msgid "High Memory Usage"
 msgstr "उच्च मेमोरी उपयोग"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "होस्टनाम"
@@ -324,6 +399,9 @@ msgstr "होस्ट"
 msgid "Hot"
 msgstr "गर्म"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "आइकन"
 
@@ -333,8 +411,20 @@ msgstr "आइकन और पाठ"
 msgid "Icons only"
 msgstr "केवल आइकन"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "ब्राउज़ करने के लिए zenity या kdialog स्थापित करें, या फ़ोल्डर का पथ लिखें।"
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "मिलान उलटें"
@@ -351,6 +441,12 @@ msgstr "सिस्टम ट्रे में चलते रहें"
 msgid "Kernel Release: {}"
 msgstr "कर्नेल रिलीज: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "भाषा"
 
@@ -360,11 +456,26 @@ msgstr "हल्का"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Linux सिस्टम ऑप्टिमाइज़र और मॉनिटर — Stacer का Rust संस्करण। GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "लॉक स्क्रीन पृष्ठभूमि मोड"
 
 msgid "Lower"
 msgstr "पीछे करें"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "अधिकतम करें"
@@ -375,11 +486,20 @@ msgstr "क्षैतिज रूप से अधिकतम करें"
 msgid "Maximize Vertically"
 msgstr "लंबवत रूप से अधिकतम करें"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "मेमोरी"
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "याद"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "मेमोरी इतिहास"
@@ -393,6 +513,9 @@ msgstr "मेमोरी: {} में से {}"
 msgid "Menu"
 msgstr "मेनू"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "बीच का फ़ैन"
 
@@ -402,8 +525,17 @@ msgstr "न्यूनतम करें"
 msgid "Minutes"
 msgstr "मिनट"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "संशोधित"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "माउस"
@@ -431,6 +563,12 @@ msgstr "नया स्टार्टअप अनुप्रयोग"
 
 msgid "Nice"
 msgstr "अच्छा"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "कोई पैकेज नहीं मिला।"
@@ -492,14 +630,29 @@ msgstr "पैकेज कैश"
 msgid "Packages ({})"
 msgstr "पैकेज ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "पथ"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "अनुमतियाँ"
 
 msgid "Platform: {}"
 msgstr "मंच: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "प्रक्रिया"
@@ -519,14 +672,29 @@ msgstr "बाहर निकलें"
 msgid "Raise windows on click"
 msgstr "क्लिक करने पर विंडो आगे लाएँ"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "पढ़ना: {}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "हर {} सेकंड में ताज़ा करें"
 
 msgid "Regular expression"
 msgstr "रेगुलर एक्सप्रेशन"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "हटाएँ"
@@ -558,8 +726,14 @@ msgstr "रेज़िडेंट"
 msgid "Resources"
 msgstr "साधन"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "चल रहा है"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "बचाना"
@@ -600,6 +774,9 @@ msgstr "कुछ न चुनें"
 msgid "Select the search directory."
 msgstr "खोज फ़ोल्डर चुनें।"
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "सेवा"
 
@@ -639,14 +816,26 @@ msgstr "आकार"
 msgid "Sleeping"
 msgstr "निष्क्रिय"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "ढीला"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "छोटा (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Snap पैकेज ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "स्रोत कोड"
@@ -656,6 +845,12 @@ msgstr "रिपॉज़िटरी प्रविष्टि नहीं 
 
 msgid "Spanned"
 msgstr "फैला हुआ"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "बूट पर शुरू"
@@ -717,6 +912,9 @@ msgstr "सिस्टम स्कैन करें"
 msgid "System Services"
 msgstr "सिस्टम सेवाएँ"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "तापमान"
 
@@ -732,14 +930,29 @@ msgstr "GPU उपयोग {}% से अधिक है।"
 msgid "The amount of memory used is over {}%."
 msgstr "मेमोरी उपयोग {}% से अधिक है।"
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "IP पता और होस्टनाम आवश्यक हैं।"
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "थीम"
 
 msgid "Time"
 msgstr "समय"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "टाइटल बार पर डबल क्लिक"
@@ -749,6 +962,12 @@ msgstr "टाइटल बार पर मध्य क्लिक"
 
 msgid "Title bar right click"
 msgstr "टाइटल बार पर दायाँ क्लिक"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "कुल {} · चयनित {}"
@@ -768,6 +987,9 @@ msgstr "प्रकार"
 msgid "Types, URI and suites are required."
 msgstr "प्रकार, URI और सूट आवश्यक हैं।"
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "चयनित अनइंस्टॉल करें ({})"
 
@@ -779,6 +1001,12 @@ msgstr "{} पैकेज अनइंस्टॉल हो रहे है�
 
 msgid "Unit"
 msgstr "इकाई"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "असहेजे बदलाव"
@@ -792,14 +1020,29 @@ msgstr "अपलोड: {}/s  कुल: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "उपयोगकर्ता"
 
 msgid "Very hot"
 msgstr "बहुत गर्म"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "वर्चुअल"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "वॉलपेपर"
@@ -819,8 +1062,14 @@ msgstr "भीतर (<)"
 msgid "Write: {}/s"
 msgstr "लिखना: {}/s"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "ज़ूम"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} खाली)"
@@ -843,8 +1092,14 @@ msgstr "{} मिले"
 msgid "{} found, showing {}"
 msgstr "{} मिले, {} दिखाए जा रहे हैं"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "{} मिनट का औसत: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "{} और पैकेज आपके चयन पर निर्भर हैं और वे भी हटाए जाएँगे।"
@@ -854,6 +1109,9 @@ msgstr "{} ट्रैश में ले जाया गया।"
 
 msgid "{} package(s) removed."
 msgstr "{} पैकेज हटाए गए।"
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "{} शुरू किया गया।"

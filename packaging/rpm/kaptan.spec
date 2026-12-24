@@ -29,6 +29,7 @@ Requires:       (libglvnd-glx or Mesa-libGL1)
 Requires:       procps-ng
 Requires:       systemd
 Recommends:     polkit
+Recommends:     smartmontools
 Recommends:     libnotify
 Recommends:     libwayland-client
 Recommends:     libwayland-egl

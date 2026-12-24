@@ -75,20 +75,41 @@ msgstr "Uygula"
 msgid "APT Repositories"
 msgstr "APT Depoları"
 
+msgid "Architecture"
+msgstr "Mimari"
+
 msgid "Ask"
 msgstr "Sor"
+
+msgid "Available"
+msgstr "Kullanılabilir"
 
 msgid "Back to categories"
 msgstr "Kategorilere dön"
 
+msgid "Base clock"
+msgstr "Temel hız"
+
+msgid "BIOS"
+msgstr "BIOS"
+
+msgid "BIOS date"
+msgstr "BIOS tarihi"
+
 msgid "Browse"
 msgstr "Gözat"
+
+msgid "Cache"
+msgstr "Önbellek"
 
 msgid "Cancel"
 msgstr "İptal"
 
 msgid "Case insensitive"
 msgstr "Büyük/küçük harf duyarsız"
+
+msgid "Caution"
+msgstr "Dikkat"
 
 msgid "Center new windows"
 msgstr "Yeni pencereleri ortala"
@@ -102,6 +123,9 @@ msgstr "Durum değişikliği"
 msgid "Chassis fan"
 msgstr "Kasa fanı"
 
+msgid "Chip"
+msgstr "Yonga"
+
 msgid "Clean"
 msgstr "Temizle"
 
@@ -110,6 +134,9 @@ msgstr "Tıklama"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "Gösterge panelinde göstermek için bağlı bir bölüme tıklayın."
+
+msgid "Clock and temperature"
+msgstr "Saat hızı ve sıcaklık"
 
 msgid "Close"
 msgstr "Kapat"
@@ -129,8 +156,17 @@ msgstr "Karşılaştırma"
 msgid "Components"
 msgstr "Bileşenler"
 
+msgid "Computer"
+msgstr "Bilgisayar"
+
+msgid "Connection"
+msgstr "Bağlantı"
+
 msgid "Continue"
 msgstr "Devam et"
+
+msgid "Cores / Threads"
+msgstr "Çekirdek / İş parçacığı"
 
 msgid "CPU"
 msgstr "İŞLEMCİ"
@@ -159,6 +195,12 @@ msgstr "İşlemci kullanım uyarısı (%)"
 msgid "Crash Reports"
 msgstr "Çökme Raporları"
 
+msgid "Current clock"
+msgstr "Şu anki hız"
+
+msgid "Current clock (average)"
+msgstr "Şu anki hız (ortalama)"
+
 msgid "Dark"
 msgstr "Koyu"
 
@@ -186,6 +228,9 @@ msgstr "Masaüstü arka plan modu"
 msgid "Desktop Settings"
 msgstr "Masaüstü Ayarları"
 
+msgid "Details"
+msgstr "Ayrıntılar"
+
 msgid "Directory"
 msgstr "Dizin"
 
@@ -201,6 +246,9 @@ msgstr "Disk Okuma / Yazma"
 msgid "Disk usage alert (%)"
 msgstr "Disk kullanım uyarısı (%)"
 
+msgid "Disks"
+msgstr "Diskler"
+
 msgid "Distribution: {}"
 msgstr "Dağıtım: {}"
 
@@ -212,6 +260,9 @@ msgstr "İNDİRME"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "İndirme: {}/s  Toplam: {}"
+
+msgid "Driver"
+msgstr "Sürücü"
 
 msgid "Dynamic workspaces"
 msgstr "Dinamik çalışma alanları"
@@ -227,6 +278,9 @@ msgstr "Depoyu Düzenle"
 
 msgid "Edit Startup Application"
 msgstr "Başlangıç Uygulamasını Düzenle"
+
+msgid "Empty"
+msgstr "Boş"
 
 msgid "Empty only"
 msgstr "Yalnızca boş"
@@ -249,6 +303,12 @@ msgstr "Eşit (=)"
 msgid "Exactly (=)"
 msgstr "Tam (=)"
 
+msgid "Failing: back up your data"
+msgstr "Arızalanıyor: verilerinizi yedekleyin"
+
+msgid "Family / Model / Stepping"
+msgstr "Aile / Model / Sürüm (stepping)"
+
 msgid "FANS"
 msgstr "FANLAR"
 
@@ -267,6 +327,9 @@ msgstr "Dosya Sistemleri"
 msgid "Filter by name, user or PID"
 msgstr "Ad, kullanıcı veya PID ile süz"
 
+msgid "Firmware"
+msgstr "Donanım yazılımı"
+
 msgid "Focus mode"
 msgstr "Odak modu"
 
@@ -275,6 +338,9 @@ msgstr "GENEL"
 
 msgid "Generic name"
 msgstr "Genel ad"
+
+msgid "Good"
+msgstr "İyi"
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "Büyük (>)"
 msgid "Group"
 msgstr "Grup"
 
+msgid "Hardware Details"
+msgstr "Donanım Ayrıntıları"
+
+msgid "Health"
+msgstr "Sağlık"
+
 msgid "High CPU Usage"
 msgstr "Yüksek İşlemci Kullanımı"
 
@@ -308,6 +380,9 @@ msgstr "Yüksek GPU Kullanımı"
 
 msgid "High Memory Usage"
 msgstr "Yüksek Bellek Kullanımı"
+
+msgid "Highest clock"
+msgstr "En yüksek hız"
 
 msgid "Hostname"
 msgstr "Bilgisayar adı"
@@ -324,6 +399,9 @@ msgstr "Hosts"
 msgid "Hot"
 msgstr "Sıcak"
 
+msgid "Hybrid design"
+msgstr "Karma yapı"
+
 msgid "Icon"
 msgstr "Simge"
 
@@ -333,8 +411,20 @@ msgstr "Simge ve metin"
 msgid "Icons only"
 msgstr "Yalnızca simge"
 
+msgid "In use"
+msgstr "Kullanılan"
+
+msgid "Install the smartmontools package to read this disk."
+msgstr "Bu diski okumak için smartmontools paketini kurun."
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "Gözatmak için zenity veya kdialog kurun ya da dizin yolunu yazın."
+
+msgid "Installed"
+msgstr "Takılı"
+
+msgid "Instruction sets"
+msgstr "Komut kümeleri"
 
 msgid "Invert match"
 msgstr "Eşleşmeyi ters çevir"
@@ -351,6 +441,12 @@ msgstr "Tepside çalışmaya devam et"
 msgid "Kernel Release: {}"
 msgstr "Çekirdek sürümü: {}"
 
+msgid "L1 data"
+msgstr "L1 veri"
+
+msgid "L1 instructions"
+msgstr "L1 komut"
+
 msgid "Language"
 msgstr "Dil"
 
@@ -360,11 +456,26 @@ msgstr "Açık"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Linux sistem iyileştirici ve izleyici — Stacer'ın Rust sürümü. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr "Yük ortalaması (1 / 5 / 15 dk)"
+
+msgid "Loading..."
+msgstr "Yükleniyor..."
+
 msgid "Lock screen background mode"
 msgstr "Kilit ekranı arka plan modu"
 
 msgid "Lower"
 msgstr "Arkaya gönder"
+
+msgid "Lowest clock"
+msgstr "En düşük hız"
+
+msgid "Mainboard"
+msgstr "Anakart"
+
+msgid "Manufacturer"
+msgstr "Üretici"
 
 msgid "Maximize"
 msgstr "Büyüt"
@@ -375,11 +486,20 @@ msgstr "Yatay büyüt"
 msgid "Maximize Vertically"
 msgstr "Dikey büyüt"
 
+msgid "Media errors"
+msgstr "Ortam hataları"
+
 msgid "Mem"
+msgstr "Bellek"
+
+msgid "Memory"
 msgstr "Bellek"
 
 msgid "MEMORY"
 msgstr "BELLEK"
+
+msgid "Memory clock"
+msgstr "Bellek hızı"
 
 msgid "Memory History"
 msgstr "Bellek Geçmişi"
@@ -393,6 +513,9 @@ msgstr "Bellek: {} / {}"
 msgid "Menu"
 msgstr "Menü"
 
+msgid "Microcode"
+msgstr "Mikrokod"
+
 msgid "Middle fan"
 msgstr "Orta fan"
 
@@ -402,8 +525,17 @@ msgstr "Simge durumuna küçült"
 msgid "Minutes"
 msgstr "Dakika"
 
+msgid "Model"
+msgstr "Model"
+
 msgid "Modified"
 msgstr "Değiştirilme"
+
+msgid "Monitors"
+msgstr "Ekranlar"
+
+msgid "Most the board supports"
+msgstr "Anakartın desteklediği en fazla"
 
 msgid "Mouse"
 msgstr "Fare"
@@ -431,6 +563,12 @@ msgstr "Yeni Başlangıç Uygulaması"
 
 msgid "Nice"
 msgstr "Öncelik"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "No graphics card was found."
+msgstr "Ekran kartı bulunamadı."
 
 msgid "No packages found."
 msgstr "Paket bulunamadı."
@@ -492,14 +630,29 @@ msgstr "Paket Önbellekleri"
 msgid "Packages ({})"
 msgstr "Paketler ({})"
 
+msgid "Part number"
+msgstr "Parça numarası"
+
 msgid "Path"
 msgstr "Yol"
+
+msgid "PCI address"
+msgstr "PCI adresi"
+
+msgid "Pending sectors"
+msgstr "Bekleyen sektörler"
 
 msgid "Permissions"
 msgstr "İzinler"
 
 msgid "Platform: {}"
 msgstr "Platform: {}"
+
+msgid "Power draw"
+msgstr "Güç tüketimi"
+
+msgid "Power profile"
+msgstr "Güç profili"
 
 msgid "Process"
 msgstr "İşlem"
@@ -519,14 +672,29 @@ msgstr "Çıkış"
 msgid "Raise windows on click"
 msgstr "Tıklanınca pencereyi öne getir"
 
+msgid "Ranks"
+msgstr "Rank sayısı"
+
+msgid "Read health data"
+msgstr "Sağlık verilerini oku"
+
 msgid "Read: {}/s"
 msgstr "Okuma: {}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr "Bu diskin sağlığını ve çalışma saatini okumak için yönetici parolası gerekir."
+
+msgid "Reallocated sectors"
+msgstr "Yeniden atanan sektörler"
 
 msgid "Refresh every {} s"
 msgstr "{} sn'de bir yenile"
 
 msgid "Regular expression"
 msgstr "Düzenli ifade"
+
+msgid "Remaining life"
+msgstr "Kalan ömür"
 
 msgid "Remove"
 msgstr "Kaldır"
@@ -558,8 +726,14 @@ msgstr "Fiziksel"
 msgid "Resources"
 msgstr "Kaynaklar"
 
+msgid "Rotation speed"
+msgstr "Dönüş hızı"
+
 msgid "Running"
 msgstr "Çalışıyor"
+
+msgid "Running at"
+msgstr "Çalıştığı hız"
 
 msgid "Save"
 msgstr "Kaydet"
@@ -600,6 +774,9 @@ msgstr "Hiçbirini seçme"
 msgid "Select the search directory."
 msgstr "Aranacak dizini seçin."
 
+msgid "Serial number"
+msgstr "Seri numarası"
+
 msgid "Service"
 msgstr "Servis"
 
@@ -639,14 +816,26 @@ msgstr "Boyut"
 msgid "Sleeping"
 msgstr "Uyku modunda"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr "Güç tasarrufu için uykuda. Kullanımdayken daha çok ayrıntı gösterilir."
+
 msgid "Sloppy"
 msgstr "Gevşek"
+
+msgid "Slot {}"
+msgstr "Yuva {}"
+
+msgid "Slots in use"
+msgstr "Dolu yuva"
 
 msgid "Smaller (<)"
 msgstr "Küçük (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Snap Paketleri ({})"
+
+msgid "Sockets"
+msgstr "Soket sayısı"
 
 msgid "Source code"
 msgstr "Kaynak kod"
@@ -656,6 +845,12 @@ msgstr "depo kaydı bulunamadı"
 
 msgid "Spanned"
 msgstr "Yayılmış"
+
+msgid "Spare blocks"
+msgstr "Yedek bloklar"
+
+msgid "Speed"
+msgstr "Hız"
 
 msgid "Start at boot"
 msgstr "Açılışta başlat"
@@ -717,6 +912,9 @@ msgstr "Sistemi Tara"
 msgid "System Services"
 msgstr "Sistem Servisleri"
 
+msgid "Temperature"
+msgstr "Sıcaklık"
+
 msgid "TEMPERATURES"
 msgstr "SICAKLIKLAR"
 
@@ -732,14 +930,29 @@ msgstr "GPU kullanımı %{} değerini aştı."
 msgid "The amount of memory used is over {}%."
 msgstr "Bellek kullanımı %{} değerini aştı."
 
+msgid "The disk's health data could not be read."
+msgstr "Diskin sağlık verileri okunamadı."
+
 msgid "The IP address and hostname fields are required."
 msgstr "IP adresi ve bilgisayar adı alanları zorunludur."
+
+msgid "The system does not report the memory modules."
+msgstr "Sistem bellek modüllerini bildirmiyor."
 
 msgid "Theme"
 msgstr "Tema"
 
 msgid "Time"
 msgstr "Zaman"
+
+msgid "Time in use"
+msgstr "Çalışma süresi"
+
+msgid "Time overheated"
+msgstr "Aşırı ısınma süresi"
+
+msgid "Times switched on"
+msgstr "Açılma sayısı"
 
 msgid "Title bar double click"
 msgstr "Başlık çubuğuna çift tıklama"
@@ -749,6 +962,12 @@ msgstr "Başlık çubuğuna orta tıklama"
 
 msgid "Title bar right click"
 msgstr "Başlık çubuğuna sağ tıklama"
+
+msgid "Total read"
+msgstr "Toplam okunan"
+
+msgid "Total written"
+msgstr "Toplam yazılan"
 
 msgid "Total {} · selected {}"
 msgstr "Toplam {} · seçilen {}"
@@ -768,6 +987,9 @@ msgstr "Türler"
 msgid "Types, URI and suites are required."
 msgstr "Tür, URI ve sürüm alanları zorunludur."
 
+msgid "Uncorrectable sectors"
+msgstr "Düzeltilemeyen sektörler"
+
 msgid "Uninstall Selected ({})"
 msgstr "Seçilenleri Kaldır ({})"
 
@@ -779,6 +1001,12 @@ msgstr "{} paket kaldırılıyor…"
 
 msgid "Unit"
 msgstr "Birim"
+
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+msgid "Unsafe shutdowns"
+msgstr "Ani kapanmalar"
 
 msgid "Unsaved changes"
 msgstr "Kaydedilmemiş değişiklikler"
@@ -792,14 +1020,29 @@ msgstr "Yükleme: {}/s  Toplam: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr "Sistemin kullandığı"
+
+msgid "Usage"
+msgstr "Kullanım"
+
 msgid "User"
 msgstr "Kullanıcı"
 
 msgid "Very hot"
 msgstr "Çok sıcak"
 
+msgid "Video BIOS"
+msgstr "Ekran kartı BIOS'u"
+
+msgid "Video memory"
+msgstr "Ekran belleği"
+
 msgid "Virtual"
 msgstr "Sanal"
+
+msgid "Virtualization"
+msgstr "Sanallaştırma"
 
 msgid "Wallpaper"
 msgstr "Duvar kâğıdı"
@@ -819,8 +1062,14 @@ msgstr "İçinde (<)"
 msgid "Write: {}/s"
 msgstr "Yazma: {}/s"
 
+msgid "Yes"
+msgstr "Evet"
+
 msgid "Zoom"
 msgstr "Yakınlaştır"
+
+msgid "{} (up to {})"
+msgstr "{} (en fazla {})"
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} boş)"
@@ -843,8 +1092,14 @@ msgstr "{} sonuç bulundu"
 msgid "{} found, showing {}"
 msgstr "{} sonuç bulundu, {} tanesi gösteriliyor"
 
+msgid "{} hours ({} days)"
+msgstr "{} saat ({} gün)"
+
 msgid "{} minute average: {}"
 msgstr "{} dakikalık ortalama: {}"
+
+msgid "{} minutes"
+msgstr "{} dakika"
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "Seçiminize bağlı {} paket daha var, onlar da kaldırılacak."
@@ -854,6 +1109,9 @@ msgstr "{} çöpe taşındı."
 
 msgid "{} package(s) removed."
 msgstr "{} paket kaldırıldı."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr "{} performans, {} verimlilik iş parçacığı"
 
 msgid "{} started."
 msgstr "{} başlatıldı."

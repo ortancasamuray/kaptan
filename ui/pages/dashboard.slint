@@ -1,7 +1,160 @@
-import { StandardListView, ListView } from "std-widgets.slint";
+import { StandardListView, ListView, ScrollView } from "std-widgets.slint";
 import { Theme } from "../theme.slint";
 import { Card, CircleBar, LineBar, UsageBar, IconButton, Icon, RingGauge } from "../widgets.slint";
 import { Dashboard } from "../globals.slint";
+
+global LevelColor {
+    public pure function get(level: int) -> color {
+        return level == 1 ? #2fbf71 : level == 2 ? #f0a500 : level == 3 ? #e5484d : Theme.text;
+    }
+}
+
+component HwTab inherits Rectangle {
+    in property <string> tab;
+    in property <string> text;
+    property <bool> active: Dashboard.hw-tab == tab;
+    height: 36px;
+    horizontal-stretch: 1;
+    border-radius: 8px;
+    background: active ? Theme.accent-soft : ta.has-hover ? Theme.card-hover : Theme.bg;
+    ta := TouchArea {
+        mouse-cursor: pointer;
+        clicked => { if (!root.active) { Dashboard.hw-message = ""; Dashboard.open-hw(root.tab); } }
+    }
+    HorizontalLayout {
+        padding-left: 10px;
+        padding-right: 10px;
+        Text {
+            text: root.text;
+            color: root.active ? Theme.accent : Theme.text;
+            font-size: Theme.font-normal;
+            font-weight: root.active ? 700 : 600;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+            overflow: elide;
+        }
+    }
+}
+
+/// Details of the processor, memory, disks or graphics cards.
+component HardwareDialog inherits Rectangle {
+    background: #000000a0;
+    function close() {
+        Dashboard.hw-message = "";
+        Dashboard.hw-open = false;
+    }
+    TouchArea { clicked => { root.close(); } }
+    // clocks, temperatures and usage are live; disk values change slowly
+    Timer {
+        interval: 2s;
+        running: Dashboard.hw-tab != "disk";
+        triggered => { Dashboard.refresh-hw(); }
+    }
+    Card {
+        width: min(parent.width - 40px, 680px);
+        height: min(parent.height - 40px, 640px);
+        TouchArea { } // clicks inside the card don't close it
+        VerticalLayout {
+            padding: 20px;
+            spacing: 12px;
+            HorizontalLayout {
+                spacing: 10px;
+                Text {
+                    text: @tr("Hardware Details");
+                    color: Theme.text;
+                    font-size: 17px;
+                    font-weight: 700;
+                    vertical-alignment: center;
+                    horizontal-stretch: 1;
+                }
+                IconButton { text: @tr("Close"); clicked => { root.close(); } }
+            }
+            HorizontalLayout {
+                spacing: 8px;
+                HwTab { tab: "cpu"; text: @tr("Processor"); }
+                HwTab { tab: "memory"; text: @tr("Memory"); }
+                HwTab { tab: "disk"; text: @tr("Disks"); }
+                HwTab { tab: "gpu"; text: @tr("Graphics Card"); }
+            }
+            if Dashboard.hw-message != "": Text {
+                text: Dashboard.hw-message;
+                color: Theme.danger;
+                font-size: Theme.font-normal;
+                wrap: word-wrap;
+            }
+            if Dashboard.hw-loading: Text {
+                text: @tr("Loading...");
+                color: Theme.text-dim;
+                font-size: Theme.font-normal;
+            }
+            sv := ScrollView {
+                vertical-stretch: 1;
+                content-width: self.visible-width;
+                content-height: content.preferred-height;
+                content := VerticalLayout {
+                    width: sv.visible-width;
+                    padding-right: 12px;
+                    spacing: 12px;
+                    alignment: start;
+                    for s in Dashboard.hw-sections: Rectangle {
+                        border-radius: 8px;
+                        background: Theme.bg;
+                        VerticalLayout {
+                            padding: 14px;
+                            spacing: 8px;
+                            Text {
+                                text: s.title;
+                                color: Theme.text;
+                                font-size: 14px;
+                                font-weight: 700;
+                                wrap: word-wrap;
+                            }
+                            if s.subtitle != "": Text {
+                                text: s.subtitle;
+                                color: Theme.text-dim;
+                                font-size: Theme.font-small;
+                                overflow: elide;
+                            }
+                            for r in s.rows: HorizontalLayout {
+                                spacing: 12px;
+                                Text {
+                                    width: 210px;
+                                    text: r.label;
+                                    color: Theme.text-dim;
+                                    font-size: Theme.font-normal;
+                                    wrap: word-wrap;
+                                }
+                                Text {
+                                    horizontal-stretch: 1;
+                                    text: r.value;
+                                    color: LevelColor.get(r.level);
+                                    font-size: Theme.font-normal;
+                                    font-weight: 600;
+                                    wrap: word-wrap;
+                                }
+                            }
+                            if s.note != "": Text {
+                                text: s.note;
+                                color: Theme.text-dim;
+                                font-size: Theme.font-small;
+                                wrap: word-wrap;
+                            }
+                            if s.smart-dev != "": HorizontalLayout {
+                                alignment: start;
+                                IconButton {
+                                    text: @tr("Read health data");
+                                    primary: true;
+                                    enabled: !Dashboard.hw-smart-busy;
+                                    clicked => { Dashboard.read-smart(s.smart-dev); }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
 
 export component DashboardPage inherits Rectangle {
   VerticalLayout {
@@ -19,6 +172,8 @@ export component DashboardPage inherits Rectangle {
             text: Dashboard.cpu-text;
             color-a: #A8E063;
             color-b: #56AB2F;
+            clickable: true;
+            clicked => { Dashboard.open-hw("cpu"); }
         }
         CircleBar {
             title: @tr("MEMORY");
@@ -26,6 +181,8 @@ export component DashboardPage inherits Rectangle {
             text: Dashboard.mem-text;
             color-a: #FFB75E;
             color-b: #ED8F03;
+            clickable: true;
+            clicked => { Dashboard.open-hw("memory"); }
         }
         CircleBar {
             title: @tr("DISK");
@@ -42,6 +199,8 @@ export component DashboardPage inherits Rectangle {
             text: Dashboard.gpu-text;
             color-a: #36D1DC;
             color-b: #5B86E5;
+            clickable: true;
+            clicked => { Dashboard.open-hw("gpu"); }
         }
     }
 
@@ -211,7 +370,7 @@ export component DashboardPage inherits Rectangle {
                 ListView {
                     preferred-height: min(520px, Dashboard.disk-rows.length * 62px);
                     for row in Dashboard.disk-rows: Rectangle {
-                        height: row.is-disk ? 56px : 62px;
+                        height: 62px;
                         border-radius: 8px;
                         background: row.selected ? Theme.accent-soft
                             : row.is-disk ? Theme.bg
@@ -274,6 +433,13 @@ export component DashboardPage inherits Rectangle {
                                     font-size: 11px;
                                     overflow: elide;
                                 }
+                                if row.health != "": Text {
+                                    text: row.health;
+                                    color: row.health-level == 0 ? Theme.text-dim : LevelColor.get(row.health-level);
+                                    font-size: 11px;
+                                    font-weight: 600;
+                                    overflow: elide;
+                                }
                                 if row.percent >= 0: HorizontalLayout {
                                     spacing: 10px;
                                     UsageBar { value: row.percent; y: 5px; horizontal-stretch: 1; }
@@ -284,10 +450,22 @@ export component DashboardPage inherits Rectangle {
                                     }
                                 }
                             }
+                            if row.is-disk: VerticalLayout {
+                                alignment: center;
+                                IconButton {
+                                    text: @tr("Details");
+                                    clicked => {
+                                        Dashboard.disks-open = false;
+                                        Dashboard.open-hw("disk");
+                                    }
+                                }
+                            }
                         }
                     }
                 }
             }
         }
     }
+
+    if Dashboard.hw-open: HardwareDialog { }
 }

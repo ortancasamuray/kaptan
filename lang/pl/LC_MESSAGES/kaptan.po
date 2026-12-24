@@ -75,20 +75,41 @@ msgstr "Zastosuj"
 msgid "APT Repositories"
 msgstr "Repozytoria APT"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "Pytaj"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "Wróć do kategorii"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "Przeglądaj"
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "Anuluj"
 
 msgid "Case insensitive"
 msgstr "Bez rozróżniania wielkości liter"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "Wyśrodkuj nowe okna"
@@ -102,6 +123,9 @@ msgstr "Zmiana stanu"
 msgid "Chassis fan"
 msgstr "Wentylator obudowy"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "Wyczyść"
 
@@ -110,6 +134,9 @@ msgstr "Kliknięcie"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "Kliknij zamontowaną partycję, aby wyświetlić ją na panelu."
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "Zamknij"
@@ -129,8 +156,17 @@ msgstr "Porównanie"
 msgid "Components"
 msgstr "Komponenty"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "Kontynuuj"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "Procesor CPU"
@@ -159,6 +195,12 @@ msgstr "Ostrzeżenie o użyciu procesora (%)"
 msgid "Crash Reports"
 msgstr "Raporty błędów"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "Ciemny"
 
@@ -186,6 +228,9 @@ msgstr "Tryb tła pulpitu"
 msgid "Desktop Settings"
 msgstr "Ustawienia pulpitu"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "Katalog"
 
@@ -201,6 +246,9 @@ msgstr "Odczyt / zapis dysku"
 msgid "Disk usage alert (%)"
 msgstr "Ostrzeżenie o zajętości dysku (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "Dystrybucja: {}"
 
@@ -212,6 +260,9 @@ msgstr "Pobieranie"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "Pobieranie: {}/s  Razem: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "Dynamiczne obszary robocze"
@@ -227,6 +278,9 @@ msgstr "Edytuj repozytorium"
 
 msgid "Edit Startup Application"
 msgstr "Edytuj aplikację autostartu"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "Tylko puste"
@@ -249,6 +303,12 @@ msgstr "Równe (=)"
 msgid "Exactly (=)"
 msgstr "Dokładnie (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "WENTYLATORY"
 
@@ -267,6 +327,9 @@ msgstr "Systemy plików"
 msgid "Filter by name, user or PID"
 msgstr "Filtruj według nazwy, użytkownika lub PID"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "Ustaw tryb"
 
@@ -275,6 +338,9 @@ msgstr "Ogólne"
 
 msgid "Generic name"
 msgstr "Nazwa ogólna"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "Większe (>)"
 msgid "Group"
 msgstr "Grupa"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "Wysokie wykorzystanie CPU"
 
@@ -308,6 +380,9 @@ msgstr "Wysokie użycie GPU"
 
 msgid "High Memory Usage"
 msgstr "Wysokie wykorzystanie pamięci"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "Nazwa hosta"
@@ -324,6 +399,9 @@ msgstr "Hosty"
 msgid "Hot"
 msgstr "Gorący"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "Ikona"
 
@@ -333,8 +411,20 @@ msgstr "Ikony i tekst"
 msgid "Icons only"
 msgstr "Tylko ikony"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "Zainstaluj zenity lub kdialog, aby przeglądać, albo wpisz ścieżkę katalogu."
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "Odwróć dopasowanie"
@@ -351,6 +441,12 @@ msgstr "Działaj dalej w zasobniku"
 msgid "Kernel Release: {}"
 msgstr "Wydanie jądra Linux: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "Język"
 
@@ -360,11 +456,26 @@ msgstr "Jasny"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Optymalizator i monitor systemu Linux — port Stacera w Rust. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "Tryb tła ekranu blokady"
 
 msgid "Lower"
 msgstr "Niżej"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "Maksymalizacja"
@@ -375,11 +486,20 @@ msgstr "Maksymalizuj poziomo"
 msgid "Maximize Vertically"
 msgstr "Maksymalizuj pionowo"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "Pam."
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "Pamięć RAM"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "Historia pamięci"
@@ -393,6 +513,9 @@ msgstr "Pamięć: {} z {}"
 msgid "Menu"
 msgstr "Menu"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "Środkowy wentylator"
 
@@ -402,8 +525,17 @@ msgstr "Minimalizuj"
 msgid "Minutes"
 msgstr "Minuty"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "Zmodyfikowano"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "Mysz"
@@ -431,6 +563,12 @@ msgstr "Nowa aplikacja autostartu"
 
 msgid "Nice"
 msgstr "Nice"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "Nie znaleziono pakietów."
@@ -492,14 +630,29 @@ msgstr "Pamięć podręczna pakietów"
 msgid "Packages ({})"
 msgstr "Pakiety ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "Ścieżka"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "Uprawnienia"
 
 msgid "Platform: {}"
 msgstr "Platforma: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "Proces"
@@ -519,14 +672,29 @@ msgstr "Wyjdź"
 msgid "Raise windows on click"
 msgstr "Podnoś okna po kliknięciu"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "Odczyt: {}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "Odświeżaj co {} s"
 
 msgid "Regular expression"
 msgstr "Wyrażenie regularne"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "Usuń"
@@ -558,8 +726,14 @@ msgstr "Rezydentna"
 msgid "Resources"
 msgstr "Zasoby"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "Działa"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "Zapisz"
@@ -600,6 +774,9 @@ msgstr "Odznacz wszystko"
 msgid "Select the search directory."
 msgstr "Wybierz katalog wyszukiwania."
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "Usługa"
 
@@ -639,14 +816,26 @@ msgstr "Rozmiar"
 msgid "Sleeping"
 msgstr "Uśpiony"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "Niedbale"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "Mniejsze (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Pakiety Snap ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "Kod źródłowy"
@@ -656,6 +845,12 @@ msgstr "nie znaleziono wpisu repozytorium"
 
 msgid "Spanned"
 msgstr "Złączenie"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "Przy starcie"
@@ -717,6 +912,9 @@ msgstr "Skanuj system"
 msgid "System Services"
 msgstr "Usługi systemowe"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "TEMPERATURY"
 
@@ -732,14 +930,29 @@ msgstr "Użycie GPU przekroczyło {}%."
 msgid "The amount of memory used is over {}%."
 msgstr "Wykorzystanie zasobów pamięci wynosi {}."
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "Pola adres IP i nazwa hosta są wymagane."
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "Motyw"
 
 msgid "Time"
 msgstr "Czas"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "Podwójne kliknięcie paska tytułu"
@@ -749,6 +962,12 @@ msgstr "Środkowe kliknięcie paska tytułu"
 
 msgid "Title bar right click"
 msgstr "Prawe kliknięcie paska tytułu"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "Razem {} · zaznaczono {}"
@@ -768,6 +987,9 @@ msgstr "Typy"
 msgid "Types, URI and suites are required."
 msgstr "Typy, URI i wydania są wymagane."
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "Odinstaluj zaznaczone ({})"
 
@@ -779,6 +1001,12 @@ msgstr "Odinstalowywanie pakietów ({})…"
 
 msgid "Unit"
 msgstr "Jednostka"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "Niezapisane zmiany"
@@ -792,14 +1020,29 @@ msgstr "Wysyłanie: {}/s Całkowity: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "Użytkownik"
 
 msgid "Very hot"
 msgstr "Bardzo gorący"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "Wirtualna"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "Tapeta"
@@ -819,8 +1062,14 @@ msgstr "W ciągu (<)"
 msgid "Write: {}/s"
 msgstr "Zapis: {}/s"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "Zbliżenie"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} wolne)"
@@ -843,8 +1092,14 @@ msgstr "Znaleziono: {}"
 msgid "{} found, showing {}"
 msgstr "Znaleziono: {}, wyświetlono: {}"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "{} Średnio na minutę: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "Dalsze pakiety zależne od wyboru, które również zostaną usunięte: {}."
@@ -854,6 +1109,9 @@ msgstr "Przeniesiono do kosza: {}."
 
 msgid "{} package(s) removed."
 msgstr "Usunięto pakiety: {}."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "Uruchomiono {}."

@@ -75,20 +75,41 @@ msgstr "Применить"
 msgid "APT Repositories"
 msgstr "Репозитории APT"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "Спрашивать"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "Назад к категориям"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "Обзор.."
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "Отмена"
 
 msgid "Case insensitive"
 msgstr "Без учёта регистра"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "Размещать новые окна по центру"
@@ -102,6 +123,9 @@ msgstr "Изменение статуса"
 msgid "Chassis fan"
 msgstr "Вентилятор корпуса"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "Очистить"
 
@@ -110,6 +134,9 @@ msgstr "По щелчку"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "Нажмите на смонтированный раздел, чтобы показать его на панели."
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "Закрыть"
@@ -129,8 +156,17 @@ msgstr "Сравнение"
 msgid "Components"
 msgstr "Компоненты"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "Продолжить"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "ЦП"
@@ -159,6 +195,12 @@ msgstr "Предупреждение о загрузке ЦП (%)"
 msgid "Crash Reports"
 msgstr "Отчёты об ошибках"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "Тёмная"
 
@@ -186,6 +228,9 @@ msgstr "Режим фона рабочего стола"
 msgid "Desktop Settings"
 msgstr "Настройки рабочего стола"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "Каталог"
 
@@ -201,6 +246,9 @@ msgstr "Чтение / запись диска"
 msgid "Disk usage alert (%)"
 msgstr "Предупреждение о заполнении диска (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "Дистрибутив: {}"
 
@@ -212,6 +260,9 @@ msgstr "Скачать"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "Загрузка: {}/с  Всего: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "Динамические рабочие столы"
@@ -227,6 +278,9 @@ msgstr "Изменить репозиторий"
 
 msgid "Edit Startup Application"
 msgstr "Изменить приложение автозапуска"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "Только пустые"
@@ -249,6 +303,12 @@ msgstr "Равно (=)"
 msgid "Exactly (=)"
 msgstr "Ровно (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "ВЕНТИЛЯТОРЫ"
 
@@ -267,6 +327,9 @@ msgstr "Файловые системы"
 msgid "Filter by name, user or PID"
 msgstr "Фильтр по имени, пользователю или PID"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "Режим фокусировки"
 
@@ -275,6 +338,9 @@ msgstr "Основное"
 
 msgid "Generic name"
 msgstr "Общее название"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "ГП"
@@ -297,6 +363,12 @@ msgstr "Больше (>)"
 msgid "Group"
 msgstr "Группа"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "Высокая загрузка процессора"
 
@@ -308,6 +380,9 @@ msgstr "Высокая загрузка ГП"
 
 msgid "High Memory Usage"
 msgstr "Высокое потребление памяти"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "Имя хоста"
@@ -324,6 +399,9 @@ msgstr "Хосты"
 msgid "Hot"
 msgstr "Горячий"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "Значок"
 
@@ -333,8 +411,20 @@ msgstr "Значки и текст"
 msgid "Icons only"
 msgstr "Только значки"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "Установите zenity или kdialog для выбора папки или введите путь вручную."
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "Инвертировать совпадение"
@@ -351,6 +441,12 @@ msgstr "Продолжить работу в трее"
 msgid "Kernel Release: {}"
 msgstr "Версия ядра: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "Язык"
 
@@ -360,11 +456,26 @@ msgstr "Светлая"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Оптимизатор и монитор системы Linux — порт Stacer на Rust. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "Режим фона экрана блокировки"
 
 msgid "Lower"
 msgstr "На задний план"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "Распахнуть"
@@ -375,11 +486,20 @@ msgstr "Распахнуть горизонтально"
 msgid "Maximize Vertically"
 msgstr "Распахнуть вертикально"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "Пам."
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "ПАМЯТЬ"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "История памяти"
@@ -393,6 +513,9 @@ msgstr "Память: {} из {}"
 msgid "Menu"
 msgstr "Меню"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "Средний вентилятор"
 
@@ -402,8 +525,17 @@ msgstr "Свернуть"
 msgid "Minutes"
 msgstr "Минуты"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "Изменён"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "По положению курсора"
@@ -431,6 +563,12 @@ msgstr "Новое приложение автозапуска"
 
 msgid "Nice"
 msgstr "Приоритет"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "Пакеты не найдены."
@@ -492,14 +630,29 @@ msgstr "Загруженные пакеты"
 msgid "Packages ({})"
 msgstr "Пакеты ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "Путь"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "Права"
 
 msgid "Platform: {}"
 msgstr "Платформа: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "Процесс"
@@ -519,14 +672,29 @@ msgstr "Выход"
 msgid "Raise windows on click"
 msgstr "Поднимать окно по щелчку"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "Чтение: {}/с"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "Обновлять каждые {} с"
 
 msgid "Regular expression"
 msgstr "Регулярное выражение"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "Удалить"
@@ -558,8 +726,14 @@ msgstr "Резидентная"
 msgid "Resources"
 msgstr "Ресурсы"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "Запущена"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "Сохранить"
@@ -600,6 +774,9 @@ msgstr "Снять выделение"
 msgid "Select the search directory."
 msgstr "Выбрать каталог поиска."
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "Служба"
 
@@ -639,14 +816,26 @@ msgstr "Размер"
 msgid "Sleeping"
 msgstr "В спящем режиме"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "По положению курсора, исключая рабочий стол"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "Меньше (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Пакеты Snap ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "Исходный код"
@@ -656,6 +845,12 @@ msgstr "запись репозитория не найдена"
 
 msgid "Spanned"
 msgstr "Заполнение"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "При загрузке"
@@ -717,6 +912,9 @@ msgstr "Сканировать систему"
 msgid "System Services"
 msgstr "Системные службы"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "ТЕМПЕРАТУРА"
 
@@ -732,14 +930,29 @@ msgstr "Загрузка ГП превысила {}%."
 msgid "The amount of memory used is over {}%."
 msgstr "Использование памяти превышает {}%."
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "Поля «IP-адрес» и «Имя хоста» обязательны."
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "Тема"
 
 msgid "Time"
 msgstr "Время"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "Двойной щелчок по заголовку"
@@ -749,6 +962,12 @@ msgstr "Средний щелчок по заголовку"
 
 msgid "Title bar right click"
 msgstr "Правый щелчок по заголовку"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "Всего {} · выбрано {}"
@@ -768,6 +987,9 @@ msgstr "Типы"
 msgid "Types, URI and suites are required."
 msgstr "Типы, URI и выпуски обязательны."
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "Удалить выбранные ({})"
 
@@ -779,6 +1001,12 @@ msgstr "Удаление пакетов ({})…"
 
 msgid "Unit"
 msgstr "Единица"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "Несохранённые изменения"
@@ -792,14 +1020,29 @@ msgstr "Отправка: {}/c Всего: {}"
 msgid "URI"
 msgstr "Адрес"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "Пользователь"
 
 msgid "Very hot"
 msgstr "Очень горячий"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "Виртуальная"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "Обои"
@@ -819,8 +1062,14 @@ msgstr "В пределах (<)"
 msgid "Write: {}/s"
 msgstr "Запись: {}/с"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "Увеличение"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} свободно)"
@@ -843,8 +1092,14 @@ msgstr "Найдено: {}"
 msgid "{} found, showing {}"
 msgstr "Найдено: {}, показано: {}"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "Среднее за {} минут: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "Ещё пакетов, зависящих от выбранных и также удаляемых: {}."
@@ -854,6 +1109,9 @@ msgstr "{} перемещён в корзину."
 
 msgid "{} package(s) removed."
 msgstr "Удалено пакетов: {}."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "{} запущена."

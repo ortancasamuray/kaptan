@@ -75,20 +75,41 @@ msgstr "Aplică"
 msgid "APT Repositories"
 msgstr "Depozite APT"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "Întreabă"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "Înapoi la categorii"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "Răsfoiește"
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "Anulare"
 
 msgid "Case insensitive"
 msgstr "Fără a ține cont de majuscule"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "Centrează ferestrele noi"
@@ -102,6 +123,9 @@ msgstr "Schimbare de stare"
 msgid "Chassis fan"
 msgstr "Ventilatorul carcasei"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "Curăță"
 
@@ -110,6 +134,9 @@ msgstr "Click"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "Faceți clic pe o partiție montată pentru a o afișa pe panou."
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "Închide"
@@ -129,8 +156,17 @@ msgstr "Comparație"
 msgid "Components"
 msgstr "Componente"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "Continuă"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "PROCESOR"
@@ -159,6 +195,12 @@ msgstr "Alertă de utilizare CPU (%)"
 msgid "Crash Reports"
 msgstr "Rapoarte de Avarie"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "Întunecată"
 
@@ -186,6 +228,9 @@ msgstr "Modul de fundal al desktopului"
 msgid "Desktop Settings"
 msgstr "Setări desktop"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "Dosar"
 
@@ -201,6 +246,9 @@ msgstr "Citire / scriere disc"
 msgid "Disk usage alert (%)"
 msgstr "Alertă de utilizare disc (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "Distribuire: {}"
 
@@ -212,6 +260,9 @@ msgstr "Descarcă"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "Descărcare: {}/s  Total: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "Spații de lucru dinamice"
@@ -227,6 +278,9 @@ msgstr "Editează depozitul"
 
 msgid "Edit Startup Application"
 msgstr "Editează aplicația de pornire"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "Doar goale"
@@ -249,6 +303,12 @@ msgstr "Egal (=)"
 msgid "Exactly (=)"
 msgstr "Exact (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "VENTILATOARE"
 
@@ -267,6 +327,9 @@ msgstr "Sisteme de fișiere"
 msgid "Filter by name, user or PID"
 msgstr "Filtrează după nume, utilizator sau PID"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "Mod Focalizare"
 
@@ -275,6 +338,9 @@ msgstr "General"
 
 msgid "Generic name"
 msgstr "Nume generic"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "Mai mare (>)"
 msgid "Group"
 msgstr "Grup"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "Utilizare Înaltă a Procesorului"
 
@@ -308,6 +380,9 @@ msgstr "Utilizare GPU ridicată"
 
 msgid "High Memory Usage"
 msgstr "Utilizare de Memorie Ridicată"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "Nume gazdă"
@@ -324,6 +399,9 @@ msgstr "Gazde"
 msgid "Hot"
 msgstr "Cald"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "Pictogramă"
 
@@ -333,8 +411,20 @@ msgstr "Pictograme și text"
 msgid "Icons only"
 msgstr "Doar pictograme"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "Instalați zenity sau kdialog pentru a răsfoi sau tastați calea dosarului."
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "Inversează potrivirea"
@@ -351,6 +441,12 @@ msgstr "Continuă în zona de notificare"
 msgid "Kernel Release: {}"
 msgstr "Eliberare Kernel: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "Limbă"
 
@@ -360,11 +456,26 @@ msgstr "Luminoasă"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Optimizator și monitor de sistem Linux — o versiune Rust a lui Stacer. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "Modul de fundal al ecranului de blocare"
 
 msgid "Lower"
 msgstr "Lăsa în Jos"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "Maximizați"
@@ -375,11 +486,20 @@ msgstr "Maximizați Orizontal"
 msgid "Maximize Vertically"
 msgstr "Maximizați Vertical"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "Mem."
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "MEMORIE"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "Istoric memorie"
@@ -393,6 +513,9 @@ msgstr "Memorie: {} din {}"
 msgid "Menu"
 msgstr "Meniu"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "Ventilatorul din mijloc"
 
@@ -402,8 +525,17 @@ msgstr "Minimizați"
 msgid "Minutes"
 msgstr "Minute"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "Modificat"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "Mouse"
@@ -431,6 +563,12 @@ msgstr "Aplicație de pornire nouă"
 
 msgid "Nice"
 msgstr "Nice"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "Nu s-au găsit pachete."
@@ -492,14 +630,29 @@ msgstr "Pachete în Cache"
 msgid "Packages ({})"
 msgstr "Pachete ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "Cale"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "Permisiuni"
 
 msgid "Platform: {}"
 msgstr "Platformă: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "Proces"
@@ -519,14 +672,29 @@ msgstr "Ieșire"
 msgid "Raise windows on click"
 msgstr "Aduce fereastra în față la clic"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "Citire: {}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "Reîmprospătează la fiecare {} s"
 
 msgid "Regular expression"
 msgstr "Expresie regulată"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "Elimină"
@@ -558,8 +726,14 @@ msgstr "Rezidentă"
 msgid "Resources"
 msgstr "Resurse"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "Pornite"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "Salvează"
@@ -600,6 +774,9 @@ msgstr "Deselectează tot"
 msgid "Select the search directory."
 msgstr "Selectați dosarul de căutare."
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "Serviciu"
 
@@ -639,14 +816,26 @@ msgstr "Mărime"
 msgid "Sleeping"
 msgstr "În repaus"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "Neîngrijit"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "Mai mic (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Pachete Snap ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "Cod sursă"
@@ -656,6 +845,12 @@ msgstr "intrarea depozitului nu a fost găsită"
 
 msgid "Spanned"
 msgstr "Etalonat"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "La pornire"
@@ -717,6 +912,9 @@ msgstr "Scanează sistemul"
 msgid "System Services"
 msgstr "Servicii de sistem"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "TEMPERATURI"
 
@@ -732,14 +930,29 @@ msgstr "Utilizarea GPU depășește {}%."
 msgid "The amount of memory used is over {}%."
 msgstr "Cantitatea de memorie folosită este de peste {}%."
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "Câmpurile adresă IP și nume gazdă sunt obligatorii."
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "Temă"
 
 msgid "Time"
 msgstr "Timp"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "Dublu clic pe bara de titlu"
@@ -749,6 +962,12 @@ msgstr "Clic mijlociu pe bara de titlu"
 
 msgid "Title bar right click"
 msgstr "Clic dreapta pe bara de titlu"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "Total {} · selectat {}"
@@ -768,6 +987,9 @@ msgstr "Tipuri"
 msgid "Types, URI and suites are required."
 msgstr "Tipurile, URI-ul și suitele sunt obligatorii."
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "Dezinstalează selectate ({})"
 
@@ -779,6 +1001,12 @@ msgstr "Se dezinstalează {} pachet(e)…"
 
 msgid "Unit"
 msgstr "Unitate"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "Modificări nesalvate"
@@ -792,14 +1020,29 @@ msgstr "Încărcare: {}/s  Total: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "Utilizator"
 
 msgid "Very hot"
 msgstr "Foarte cald"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "Virtuală"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "Imagine de Fundal"
@@ -819,8 +1062,14 @@ msgstr "În ultimele (<)"
 msgid "Write: {}/s"
 msgstr "Scriere: {}/s"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "Zoom"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} liber)"
@@ -843,8 +1092,14 @@ msgstr "{} găsite"
 msgid "{} found, showing {}"
 msgstr "{} găsite, se afișează {}"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "{} Minut Medie: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "Încă {} pachet(e) depind de selecție și vor fi de asemenea eliminate."
@@ -854,6 +1109,9 @@ msgstr "{} mutat la coșul de gunoi."
 
 msgid "{} package(s) removed."
 msgstr "{} pachet(e) eliminat(e)."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "{} pornit."

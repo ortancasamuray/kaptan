@@ -75,20 +75,41 @@ msgstr "Alkalmaz"
 msgid "APT Repositories"
 msgstr "APT-tárolók"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "Kérdezzen"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "Vissza a kategóriákhoz"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "Tallózás"
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "Mégse"
 
 msgid "Case insensitive"
 msgstr "Kis- és nagybetű nem számít"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "Új ablakok középre helyezése"
@@ -102,6 +123,9 @@ msgstr "Állapotváltozás"
 msgid "Chassis fan"
 msgstr "Házventilátor"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "Tisztítás"
 
@@ -110,6 +134,9 @@ msgstr "Kattintás"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "Kattintson egy csatolt partícióra, hogy a vezérlőpulton jelenjen meg."
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "Bezárás"
@@ -129,8 +156,17 @@ msgstr "Összehasonlítás"
 msgid "Components"
 msgstr "Komponensek"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "Folytatás"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "CPU"
@@ -159,6 +195,12 @@ msgstr "Processzorhasználati figyelmeztetés (%)"
 msgid "Crash Reports"
 msgstr "Összeomlás Jelentések"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "Sötét"
 
@@ -186,6 +228,9 @@ msgstr "Asztal háttérmódja"
 msgid "Desktop Settings"
 msgstr "Asztalbeállítások"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "Mappa"
 
@@ -201,6 +246,9 @@ msgstr "Lemez olvasás / írás"
 msgid "Disk usage alert (%)"
 msgstr "Lemezhasználati figyelmeztetés (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "Disztribúció: {}"
 
@@ -212,6 +260,9 @@ msgstr "Letöltés"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "Letöltés: {}/s  Összesen: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "Dinamikus munkaterületek"
@@ -227,6 +278,9 @@ msgstr "Tároló szerkesztése"
 
 msgid "Edit Startup Application"
 msgstr "Automatikusan induló alkalmazás szerkesztése"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "Csak üresek"
@@ -249,6 +303,12 @@ msgstr "Egyenlő (=)"
 msgid "Exactly (=)"
 msgstr "Pontosan (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "VENTILÁTOROK"
 
@@ -267,6 +327,9 @@ msgstr "Fájlrendszerek"
 msgid "Filter by name, user or PID"
 msgstr "Szűrés név, felhasználó vagy PID szerint"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "Fókusz mód"
 
@@ -275,6 +338,9 @@ msgstr "Általános"
 
 msgid "Generic name"
 msgstr "Általános név"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "Nagyobb (>)"
 msgid "Group"
 msgstr "Csoport"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "Magas Processzorhasználat"
 
@@ -308,6 +380,9 @@ msgstr "Magas GPU-használat"
 
 msgid "High Memory Usage"
 msgstr "Magas Memóriahasználat"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "Gépnév"
@@ -324,6 +399,9 @@ msgstr "Gépek"
 msgid "Hot"
 msgstr "Meleg"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "Ikon"
 
@@ -333,8 +411,20 @@ msgstr "Ikonok és szöveg"
 msgid "Icons only"
 msgstr "Csak ikonok"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "A tallózáshoz telepítse a zenity vagy a kdialog programot, vagy írja be a mappa útvonalát."
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "Egyezés megfordítása"
@@ -351,6 +441,12 @@ msgstr "Futás a tálcán"
 msgid "Kernel Release: {}"
 msgstr "Kernel Kiadás: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "Nyelv"
 
@@ -360,11 +456,26 @@ msgstr "Világos"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Linux rendszeroptimalizáló és -figyelő — a Stacer Rust-változata. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "Zárolási képernyő háttérmódja"
 
 msgid "Lower"
 msgstr "Alsó"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "Maximalizálás"
@@ -375,11 +486,20 @@ msgstr "Vízszintes Maximalizállás"
 msgid "Maximize Vertically"
 msgstr "Függőleges Maximalizállás"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "Mem."
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "MEMÓRIA"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "Memóriaelőzmények"
@@ -393,6 +513,9 @@ msgstr "Memória: {} / {}"
 msgid "Menu"
 msgstr "Menü"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "Középső ventilátor"
 
@@ -402,8 +525,17 @@ msgstr "Minimalizálás"
 msgid "Minutes"
 msgstr "Perc"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "Módosítva"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "Egér"
@@ -431,6 +563,12 @@ msgstr "Új automatikusan induló alkalmazás"
 
 msgid "Nice"
 msgstr "Szép"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "Nem található csomag."
@@ -492,14 +630,29 @@ msgstr "Csomag Gyorsítótárak"
 msgid "Packages ({})"
 msgstr "Csomagok ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "Útvonal"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "Jogosultságok"
 
 msgid "Platform: {}"
 msgstr "Platform: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "Folyamat"
@@ -519,14 +672,29 @@ msgstr "Kilépés"
 msgid "Raise windows on click"
 msgstr "Ablak előtérbe hozása kattintáskor"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "Olvasás: {}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "Frissítés {} másodpercenként"
 
 msgid "Regular expression"
 msgstr "Reguláris kifejezés"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "Eltávolítás"
@@ -558,8 +726,14 @@ msgstr "Rezidens"
 msgid "Resources"
 msgstr "Erőforrások"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "Futó"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "Mentés"
@@ -600,6 +774,9 @@ msgstr "Kijelölés törlése"
 msgid "Select the search directory."
 msgstr "Válassza ki a keresési mappát."
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "Szolgáltatás"
 
@@ -639,14 +816,26 @@ msgstr "Méret"
 msgid "Sleeping"
 msgstr "Alvó állapotban"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "Hanyag"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "Kisebb (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Snap-csomagok ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "Forráskód"
@@ -656,6 +845,12 @@ msgstr "a tárolóbejegyzés nem található"
 
 msgid "Spanned"
 msgstr "Nyújtott"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "Rendszerindításkor"
@@ -717,6 +912,9 @@ msgstr "Rendszer átvizsgálása"
 msgid "System Services"
 msgstr "Rendszerszolgáltatások"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "HŐMÉRSÉKLETEK"
 
@@ -732,14 +930,29 @@ msgstr "A GPU-használat meghaladta a(z) {}%-ot."
 msgid "The amount of memory used is over {}%."
 msgstr "A felhasznált memória mennyiség meghaladja a {}%-ot."
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "Az IP-cím és a gépnév mező kitöltése kötelező."
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "Téma"
 
 msgid "Time"
 msgstr "Idő"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "Dupla kattintás a címsoron"
@@ -749,6 +962,12 @@ msgstr "Középső kattintás a címsoron"
 
 msgid "Title bar right click"
 msgstr "Jobb kattintás a címsoron"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "Összesen {} · kijelölve {}"
@@ -768,6 +987,9 @@ msgstr "Típusok"
 msgid "Types, URI and suites are required."
 msgstr "A típusok, az URI és a kiadások kötelezők."
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "Kijelöltek eltávolítása ({})"
 
@@ -779,6 +1001,12 @@ msgstr "{} csomag eltávolítása…"
 
 msgid "Unit"
 msgstr "Egység"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "Mentetlen változtatások"
@@ -792,14 +1020,29 @@ msgstr "Feltöltés: {}/s Összesen: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "Felhasználó"
 
 msgid "Very hot"
 msgstr "Nagyon meleg"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "Virtuális"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "Háttérkép"
@@ -819,8 +1062,14 @@ msgstr "Belül (<)"
 msgid "Write: {}/s"
 msgstr "Írás: {}/s"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "Nagyítás"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} szabad)"
@@ -843,8 +1092,14 @@ msgstr "{} találat"
 msgid "{} found, showing {}"
 msgstr "{} találat, {} megjelenítve"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "{} Perc Átlaga: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "További {} csomag függ a kijelöléstől, ezek is eltávolításra kerülnek."
@@ -854,6 +1109,9 @@ msgstr "{} áthelyezve a kukába."
 
 msgid "{} package(s) removed."
 msgstr "{} csomag eltávolítva."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "{} elindítva."

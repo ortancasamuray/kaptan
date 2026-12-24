@@ -75,20 +75,41 @@ msgstr "Toepassen"
 msgid "APT Repositories"
 msgstr "APT-pakketbronnen"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "Vragen"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "Terug naar de categorieën"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "Bladeren"
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "Annuleren"
 
 msgid "Case insensitive"
 msgstr "Hoofdletterongevoelig"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "Nieuwe vensters centreren"
@@ -102,6 +123,9 @@ msgstr "Gewijzigd (status)"
 msgid "Chassis fan"
 msgstr "Behuizingsventilator"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "Opschonen"
 
@@ -110,6 +134,9 @@ msgstr "Klik"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "Klik op een aangekoppelde partitie om deze op het dashboard te tonen."
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "Sluiten"
@@ -129,8 +156,17 @@ msgstr "Vergelijking"
 msgid "Components"
 msgstr "Onderdelen"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "Doorgaan"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "CPU (processor)"
@@ -159,6 +195,12 @@ msgstr "Waarschuwing processorgebruik (%)"
 msgid "Crash Reports"
 msgstr "Crashrapporten"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "Donker"
 
@@ -186,6 +228,9 @@ msgstr "Achtergrondmodus van het bureaublad"
 msgid "Desktop Settings"
 msgstr "Bureaubladinstellingen"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "Map"
 
@@ -201,6 +246,9 @@ msgstr "Schijf lezen / schrijven"
 msgid "Disk usage alert (%)"
 msgstr "Waarschuwing schijfgebruik (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "Distributie: {}"
 
@@ -212,6 +260,9 @@ msgstr "Downloaden"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "Download: {}/s  Totaal: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "Dynamische werkbladen"
@@ -227,6 +278,9 @@ msgstr "Pakketbron bewerken"
 
 msgid "Edit Startup Application"
 msgstr "Opstarttoepassing bewerken"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "Alleen lege"
@@ -249,6 +303,12 @@ msgstr "Gelijk (=)"
 msgid "Exactly (=)"
 msgstr "Precies (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "VENTILATOREN"
 
@@ -267,6 +327,9 @@ msgstr "Bestandssystemen"
 msgid "Filter by name, user or PID"
 msgstr "Filteren op naam, gebruiker of PID"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "Focusmodus"
 
@@ -275,6 +338,9 @@ msgstr "Algemeen"
 
 msgid "Generic name"
 msgstr "Algemene naam"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "Groter (>)"
 msgid "Group"
 msgstr "Groep"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "Hoog CPU-gebruik"
 
@@ -308,6 +380,9 @@ msgstr "Hoog GPU-gebruik"
 
 msgid "High Memory Usage"
 msgstr "Hoog geheugengebruik"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "Hostnaam"
@@ -324,6 +399,9 @@ msgstr "Hosts"
 msgid "Hot"
 msgstr "Warm"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "Pictogram"
 
@@ -333,8 +411,20 @@ msgstr "Pictogrammen en tekst"
 msgid "Icons only"
 msgstr "Alleen pictogrammen"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "Installeer zenity of kdialog om te bladeren, of typ het pad van de map."
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "Overeenkomst omkeren"
@@ -351,6 +441,12 @@ msgstr "Doorgaan in het systeemvak"
 msgid "Kernel Release: {}"
 msgstr "Kernelversie: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "Taal"
 
@@ -360,11 +456,26 @@ msgstr "Licht"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Linux-systeemoptimalisatie en -monitor — een Rust-versie van Stacer. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "Achtergrondmodus van het vergrendelscherm"
 
 msgid "Lower"
 msgstr "Verlagen"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "Maximaliseren"
@@ -375,11 +486,20 @@ msgstr "Horizontaal maximaliseren"
 msgid "Maximize Vertically"
 msgstr "Verticaal maximaliseren"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "Geh."
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "GEHEUGEN"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "Geheugengeschiedenis"
@@ -393,6 +513,9 @@ msgstr "Geheugen: {} van {}"
 msgid "Menu"
 msgstr "Menu"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "Middelste ventilator"
 
@@ -402,8 +525,17 @@ msgstr "Minimaliseren"
 msgid "Minutes"
 msgstr "Minuten"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "Gewijzigd"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "Muis"
@@ -431,6 +563,12 @@ msgstr "Nieuwe opstarttoepassing"
 
 msgid "Nice"
 msgstr "Nice"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "Geen pakketten gevonden."
@@ -492,14 +630,29 @@ msgstr "Pakketcaches"
 msgid "Packages ({})"
 msgstr "Pakketten ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "Pad"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "Rechten"
 
 msgid "Platform: {}"
 msgstr "Platform: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "Proces"
@@ -519,14 +672,29 @@ msgstr "Afsluiten"
 msgid "Raise windows on click"
 msgstr "Vensters naar voren halen bij klikken"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "Lezen: {}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "Elke {} s vernieuwen"
 
 msgid "Regular expression"
 msgstr "Reguliere expressie"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "Verwijderen"
@@ -558,8 +726,14 @@ msgstr "Resident"
 msgid "Resources"
 msgstr "Bronnen"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "Wordt uitgevoerd"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "Opslaan"
@@ -600,6 +774,9 @@ msgstr "Niets selecteren"
 msgid "Select the search directory."
 msgstr "Selecteer de zoekmap."
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "Dienst"
 
@@ -639,14 +816,26 @@ msgstr "Grootte"
 msgid "Sleeping"
 msgstr "In slaapstand"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "Slordig"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "Kleiner (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Snap-pakketten ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "Broncode"
@@ -656,6 +845,12 @@ msgstr "pakketbronvermelding niet gevonden"
 
 msgid "Spanned"
 msgstr "Opvullen"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "Bij opstarten"
@@ -717,6 +912,9 @@ msgstr "Systeem scannen"
 msgid "System Services"
 msgstr "Systeemdiensten"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "TEMPERATUREN"
 
@@ -732,14 +930,29 @@ msgstr "Het GPU-gebruik is hoger dan {}%."
 msgid "The amount of memory used is over {}%."
 msgstr "Het geheugengebruik is meer dan {}%."
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "De velden IP-adres en hostnaam zijn verplicht."
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "Thema"
 
 msgid "Time"
 msgstr "Tijd"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "Dubbelklik op titelbalk"
@@ -749,6 +962,12 @@ msgstr "Middelklik op titelbalk"
 
 msgid "Title bar right click"
 msgstr "Rechtsklik op titelbalk"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "Totaal {} · geselecteerd {}"
@@ -768,6 +987,9 @@ msgstr "Typen"
 msgid "Types, URI and suites are required."
 msgstr "Typen, URI en suites zijn verplicht."
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "Geselecteerde verwijderen ({})"
 
@@ -779,6 +1001,12 @@ msgstr "{} pakket(ten) worden verwijderd…"
 
 msgid "Unit"
 msgstr "Eenheid"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "Niet-opgeslagen wijzigingen"
@@ -792,14 +1020,29 @@ msgstr "Upload: {}/s  Totaal: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "Gebruiker"
 
 msgid "Very hot"
 msgstr "Zeer heet"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "Virtueel"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "Achtergrond"
@@ -819,8 +1062,14 @@ msgstr "Binnen (<)"
 msgid "Write: {}/s"
 msgstr "Schrijven: {}/s"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "Vergroten"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} vrij)"
@@ -843,8 +1092,14 @@ msgstr "{} gevonden"
 msgid "{} found, showing {}"
 msgstr "{} gevonden, {} getoond"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "{} gemiddeld aantal minuten: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "Nog {} pakket(ten) zijn afhankelijk van uw selectie en worden ook verwijderd."
@@ -854,6 +1109,9 @@ msgstr "{} naar de prullenbak verplaatst."
 
 msgid "{} package(s) removed."
 msgstr "{} pakket(ten) verwijderd."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "{} gestart."

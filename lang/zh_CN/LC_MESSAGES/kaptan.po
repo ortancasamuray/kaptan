@@ -75,20 +75,41 @@ msgstr "应用"
 msgid "APT Repositories"
 msgstr "APT 软件源"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "询问"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "返回分类"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "浏览"
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "取消"
 
 msgid "Case insensitive"
 msgstr "不区分大小写"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "新窗口居中"
@@ -102,6 +123,9 @@ msgstr "状态更改"
 msgid "Chassis fan"
 msgstr "机箱风扇"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "清理"
 
@@ -110,6 +134,9 @@ msgstr "点击"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "点击已挂载的分区，在仪表盘上显示它。"
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "关闭"
@@ -129,8 +156,17 @@ msgstr "比较"
 msgid "Components"
 msgstr "组件"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "继续"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "CPU"
@@ -159,6 +195,12 @@ msgstr "CPU 使用率警告（%）"
 msgid "Crash Reports"
 msgstr "崩溃报告"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "深色"
 
@@ -186,6 +228,9 @@ msgstr "桌面背景模式"
 msgid "Desktop Settings"
 msgstr "桌面设置"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "目录"
 
@@ -201,6 +246,9 @@ msgstr "磁盘读取 / 写入"
 msgid "Disk usage alert (%)"
 msgstr "磁盘使用率警告（%）"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "发行版: {}"
 
@@ -212,6 +260,9 @@ msgstr "下载"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "下载：{}/s  总计：{}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "动态工作区"
@@ -227,6 +278,9 @@ msgstr "编辑软件源"
 
 msgid "Edit Startup Application"
 msgstr "编辑开机启动程序"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "仅空项"
@@ -249,6 +303,12 @@ msgstr "等于 (=)"
 msgid "Exactly (=)"
 msgstr "等于 (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "风扇"
 
@@ -267,6 +327,9 @@ msgstr "文件系统"
 msgid "Filter by name, user or PID"
 msgstr "按名称、用户或 PID 过滤"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "焦点模式"
 
@@ -275,6 +338,9 @@ msgstr "常规"
 
 msgid "Generic name"
 msgstr "通用名称"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "大于 (>)"
 msgid "Group"
 msgstr "群组"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "CPU负载高"
 
@@ -308,6 +380,9 @@ msgstr "GPU 使用率过高"
 
 msgid "High Memory Usage"
 msgstr "内存负载高"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "主机名"
@@ -324,6 +399,9 @@ msgstr "主机"
 msgid "Hot"
 msgstr "较热"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "图标"
 
@@ -333,8 +411,20 @@ msgstr "图标和文字"
 msgid "Icons only"
 msgstr "仅图标"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "请安装 zenity 或 kdialog 以浏览，或直接输入目录路径。"
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "反向匹配"
@@ -351,6 +441,12 @@ msgstr "在系统托盘中继续运行"
 msgid "Kernel Release: {}"
 msgstr "内核版本: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "语言"
 
@@ -360,11 +456,26 @@ msgstr "浅色"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Linux 系统优化与监控工具 — Stacer 的 Rust 移植版。GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "锁屏背景模式"
 
 msgid "Lower"
 msgstr "更低"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "最大化"
@@ -375,11 +486,20 @@ msgstr "水平最大化"
 msgid "Maximize Vertically"
 msgstr "垂直最大化"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "内存"
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "内存"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "内存历史"
@@ -393,6 +513,9 @@ msgstr "内存：{} / {}"
 msgid "Menu"
 msgstr "菜单"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "中间风扇"
 
@@ -402,8 +525,17 @@ msgstr "最小化"
 msgid "Minutes"
 msgstr "分钟"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "修改时间"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "鼠标"
@@ -431,6 +563,12 @@ msgstr "新建开机启动程序"
 
 msgid "Nice"
 msgstr "优先值"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "未找到软件包。"
@@ -492,14 +630,29 @@ msgstr "包缓存"
 msgid "Packages ({})"
 msgstr "软件包（{}）"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "路径"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "权限"
 
 msgid "Platform: {}"
 msgstr "平台: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "进程"
@@ -519,14 +672,29 @@ msgstr "退出"
 msgid "Raise windows on click"
 msgstr "点击时提升窗口"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "读取：{}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "每 {} 秒刷新"
 
 msgid "Regular expression"
 msgstr "正则表达式"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "移除"
@@ -558,8 +726,14 @@ msgstr "常驻内存"
 msgid "Resources"
 msgstr "系统资源"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "正在运行"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "保存"
@@ -600,6 +774,9 @@ msgstr "全不选"
 msgid "Select the search directory."
 msgstr "请选择搜索目录。"
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "服务"
 
@@ -639,14 +816,26 @@ msgstr "大小"
 msgid "Sleeping"
 msgstr "休眠中"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "滑过"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "小于 (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Snap 软件包（{}）"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "源代码"
@@ -656,6 +845,12 @@ msgstr "未找到软件源条目"
 
 msgid "Spanned"
 msgstr "贯穿"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "开机启动"
@@ -717,6 +912,9 @@ msgstr "扫描系统"
 msgid "System Services"
 msgstr "系统服务"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "温度"
 
@@ -732,14 +930,29 @@ msgstr "GPU 使用率超过 {}%。"
 msgid "The amount of memory used is over {}%."
 msgstr "内存使用量已过{}%。"
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "IP 地址和主机名为必填项。"
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "主题"
 
 msgid "Time"
 msgstr "时间"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "双击标题栏"
@@ -749,6 +962,12 @@ msgstr "中键点击标题栏"
 
 msgid "Title bar right click"
 msgstr "右键点击标题栏"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "总计 {} · 已选 {}"
@@ -768,6 +987,9 @@ msgstr "类型"
 msgid "Types, URI and suites are required."
 msgstr "类型、URI 和套件为必填项。"
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "卸载所选（{}）"
 
@@ -779,6 +1001,12 @@ msgstr "正在卸载 {} 个软件包…"
 
 msgid "Unit"
 msgstr "单位"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "未保存的更改"
@@ -792,14 +1020,29 @@ msgstr "上传: {}/s 总计: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "用户"
 
 msgid "Very hot"
 msgstr "过热"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "虚拟内存"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "壁纸"
@@ -819,8 +1062,14 @@ msgstr "以内 (<)"
 msgid "Write: {}/s"
 msgstr "写入：{}/s"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "缩放"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  （可用 {}）"
@@ -843,8 +1092,14 @@ msgstr "找到 {} 个"
 msgid "{} found, showing {}"
 msgstr "找到 {} 个，显示 {} 个"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "{} 分钟平均值: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "另有 {} 个软件包依赖于所选项，也将被移除。"
@@ -854,6 +1109,9 @@ msgstr "已将 {} 移到回收站。"
 
 msgid "{} package(s) removed."
 msgstr "已移除 {} 个软件包。"
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "已启动 {}。"

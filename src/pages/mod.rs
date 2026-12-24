@@ -4,6 +4,7 @@ pub mod apt;
 pub mod cleaner;
 pub mod desktop;
 pub mod disks;
+pub mod hardware;
 pub mod hosts;
 pub mod monitor;
 pub mod processes;

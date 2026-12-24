@@ -75,20 +75,41 @@ msgstr "ಅನ್ವಯಿಸು"
 msgid "APT Repositories"
 msgstr "APT ರೆಪೊಸಿಟರಿಗಳು"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "ಕೇಳು"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "ವರ್ಗಗಳಿಗೆ ಹಿಂತಿರುಗಿ"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "ಬ್ರೌಸ್ ಮಾಡು"
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "ರದ್ದುಮಾಡು"
 
 msgid "Case insensitive"
 msgstr "ಅಕ್ಷರ ಗಾತ್ರ ನಿರ್ಲಕ್ಷಿಸು"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "ಹೊಸ ವಿಂಡೋಗಳನ್ನು ಮಧ್ಯದಲ್ಲಿ ಇರಿಸು"
@@ -102,6 +123,9 @@ msgstr "ಸ್ಥಿತಿ ಬದಲಾವಣೆ"
 msgid "Chassis fan"
 msgstr "ಕೇಸ್ ಫ್ಯಾನ್"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "ಸ್ವಚ್ಛಗೊಳಿಸು"
 
@@ -110,6 +134,9 @@ msgstr "ಕ್ಲಿಕ್"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ ತೋರಿಸಲು ಮೌಂಟ್ ಮಾಡಿದ ವಿಭಾಗದ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ."
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "ಮುಚ್ಚು"
@@ -129,8 +156,17 @@ msgstr "ಹೋಲಿಕೆ"
 msgid "Components"
 msgstr "ಘಟಕಗಳು"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "ಮುಂದುವರಿಸು"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "ಕೇಂದ್ರ ಸಂಸ್ಕರಣ ಘಟಕ"
@@ -159,6 +195,12 @@ msgstr "CPU ಬಳಕೆ ಎಚ್ಚರಿಕೆ (%)"
 msgid "Crash Reports"
 msgstr "ಕ್ರ್ಯಾಶ್ ವರದಿಗಳು"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "ಗಾಢ"
 
@@ -186,6 +228,9 @@ msgstr "ಡೆಸ್ಕ್‌ಟಾಪ್ ಹಿನ್ನೆಲೆ ವಿಧಾ�
 msgid "Desktop Settings"
 msgstr "ಡೆಸ್ಕ್‌ಟಾಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "ಫೋಲ್ಡರ್"
 
@@ -201,6 +246,9 @@ msgstr "ಡಿಸ್ಕ್ ಓದು / ಬರೆ"
 msgid "Disk usage alert (%)"
 msgstr "ಡಿಸ್ಕ್ ಬಳಕೆ ಎಚ್ಚರಿಕೆ (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "ವಿತರಣೆ: {}"
 
@@ -212,6 +260,9 @@ msgstr "ಡೌನ್‌ಲೋಡ್"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "ಡೌನ್‌ಲೋಡ್: {}/s  ಒಟ್ಟು: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "ಡೈನಾಮಿಕ್ ಕಾರ್ಯಕ್ಷೇತ್ರಗಳು"
@@ -227,6 +278,9 @@ msgstr "ರೆಪೊಸಿಟರಿ ಸಂಪಾದಿಸು"
 
 msgid "Edit Startup Application"
 msgstr "ಆರಂಭಿಕ ಅಪ್ಲಿಕೇಶನ್ ಸಂಪಾದಿಸು"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "ಖಾಲಿ ಮಾತ್ರ"
@@ -249,6 +303,12 @@ msgstr "ಸಮಾನ (=)"
 msgid "Exactly (=)"
 msgstr "ನಿಖರವಾಗಿ (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "ಫ್ಯಾನ್‌ಗಳು"
 
@@ -267,6 +327,9 @@ msgstr "ಫೈಲ್ ವ್ಯವಸ್ಥೆಗಳು"
 msgid "Filter by name, user or PID"
 msgstr "ಹೆಸರು, ಬಳಕೆದಾರ ಅಥವಾ PID ಮೂಲಕ ಶೋಧಿಸು"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "ಫೋಕಸ್ ವಿಧಾನ"
 
@@ -275,6 +338,9 @@ msgstr "ಸಾಮಾನ್ಯ"
 
 msgid "Generic name"
 msgstr "ಸಾಮಾನ್ಯ ಹೆಸರು"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "ದೊಡ್ಡದು (>)"
 msgid "Group"
 msgstr "ಗುಂಪು"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "ಹೆಚ್ಚಿನ CPU ಬಳಕೆ"
 
@@ -308,6 +380,9 @@ msgstr "ಹೆಚ್ಚಿನ GPU ಬಳಕೆ"
 
 msgid "High Memory Usage"
 msgstr "ಹೆಚ್ಚಿನ ಮೆಮೊರಿ ಬಳಕೆ"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "ಹೋಸ್ಟ್ ಹೆಸರು"
@@ -324,6 +399,9 @@ msgstr "ಹೋಸ್ಟ್‌ಗಳು"
 msgid "Hot"
 msgstr "ಬಿಸಿ"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "ಐಕಾನ್"
 
@@ -333,8 +411,20 @@ msgstr "ಐಕಾನ್‌ಗಳು ಮತ್ತು ಪಠ್ಯ"
 msgid "Icons only"
 msgstr "ಐಕಾನ್‌ಗಳು ಮಾತ್ರ"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "ಬ್ರೌಸ್ ಮಾಡಲು zenity ಅಥವಾ kdialog ಸ್ಥಾಪಿಸಿ, ಅಥವಾ ಫೋಲ್ಡರ್ ಮಾರ್ಗವನ್ನು ಟೈಪ್ ಮಾಡಿ."
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "ಹೊಂದಾಣಿಕೆ ತಿರುಗಿಸು"
@@ -351,6 +441,12 @@ msgstr "ಸಿಸ್ಟಮ್ ಟ್ರೇನಲ್ಲಿ ಚಾಲನೆಯಲ�
 msgid "Kernel Release: {}"
 msgstr "ಕರ್ನಲ್ ಬಿಡುಗಡೆ: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "ಭಾಷೆ"
 
@@ -360,11 +456,26 @@ msgstr "ತಿಳಿ"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Linux ಸಿಸ್ಟಮ್ ಆಪ್ಟಿಮೈಸರ್ ಮತ್ತು ಮಾನಿಟರ್ — Stacer ನ Rust ಆವೃತ್ತಿ. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "ಲಾಕ್ ಪರದೆ ಹಿನ್ನೆಲೆ ವಿಧಾನ"
 
 msgid "Lower"
 msgstr "ಹಿಂದಕ್ಕೆ ಕಳುಹಿಸು"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "ಗರಿಷ್ಠಗೊಳಿಸು"
@@ -375,11 +486,20 @@ msgstr "ಅಡ್ಡವಾಗಿ ಗರಿಷ್ಠಗೊಳಿಸು"
 msgid "Maximize Vertically"
 msgstr "ಲಂಬವಾಗಿ ಗರಿಷ್ಠಗೊಳಿಸು"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "ಮೆಮೊರಿ"
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "ಸ್ಮೃತಿ"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "ಮೆಮೊರಿ ಇತಿಹಾಸ"
@@ -393,6 +513,9 @@ msgstr "ಮೆಮೊರಿ: {} ರಲ್ಲಿ {}"
 msgid "Menu"
 msgstr "ಮೆನು"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "ಮಧ್ಯದ ಫ್ಯಾನ್"
 
@@ -402,8 +525,17 @@ msgstr "ಕನಿಷ್ಠಗೊಳಿಸು"
 msgid "Minutes"
 msgstr "ನಿಮಿಷಗಳು"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "ಮಾರ್ಪಡಿಸಲಾಗಿದೆ"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "ಮೌಸ್"
@@ -431,6 +563,12 @@ msgstr "ಹೊಸ ಆರಂಭಿಕ ಅಪ್ಲಿಕೇಶನ್"
 
 msgid "Nice"
 msgstr "ನೈಸ್"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "ಯಾವುದೇ ಪ್ಯಾಕೇಜ್ ಕಂಡುಬಂದಿಲ್ಲ."
@@ -492,14 +630,29 @@ msgstr "ಪ್ಯಾಕೇಜ್ ಸಂಗ್ರಹ"
 msgid "Packages ({})"
 msgstr "ಪ್ಯಾಕೇಜ್‌ಗಳು ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "ಮಾರ್ಗ"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "ಅನುಮತಿಗಳು"
 
 msgid "Platform: {}"
 msgstr "ವೇದಿಕೆ: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "ಪ್ರಕ್ರಿಯೆ"
@@ -519,14 +672,29 @@ msgstr "ನಿರ್ಗಮಿಸು"
 msgid "Raise windows on click"
 msgstr "ಕ್ಲಿಕ್ ಮಾಡಿದಾಗ ವಿಂಡೋವನ್ನು ಮುಂದೆ ತರು"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "ಓದು: {}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "ಪ್ರತಿ {} ಸೆಕೆಂಡಿಗೆ ರಿಫ್ರೆಶ್ ಮಾಡು"
 
 msgid "Regular expression"
 msgstr "ರೆಗ್ಯುಲರ್ ಎಕ್ಸ್‌ಪ್ರೆಶನ್"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "ತೆಗೆದುಹಾಕು"
@@ -558,8 +726,14 @@ msgstr "ರೆಸಿಡೆಂಟ್"
 msgid "Resources"
 msgstr "ಸಂಪನ್ಮೂಲಗಳು"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "ಚಾಲನೆಯಲ್ಲಿದೆ"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "ಉಳಿಸಿ"
@@ -600,6 +774,9 @@ msgstr "ಯಾವುದನ್ನೂ ಆಯ್ಕೆ ಮಾಡಬೇಡ"
 msgid "Select the search directory."
 msgstr "ಹುಡುಕಾಟ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ."
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "ಸೇವೆ"
 
@@ -639,14 +816,26 @@ msgstr "ಗಾತ್ರ"
 msgid "Sleeping"
 msgstr "ನಿದ್ರಾ ಸ್ಥಿತಿಯಲ್ಲಿದೆ"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "ಸಡಿಲ"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "ಚಿಕ್ಕದು (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Snap ಪ್ಯಾಕೇಜ್‌ಗಳು ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "ಮೂಲ ಕೋಡ್"
@@ -656,6 +845,12 @@ msgstr "ರೆಪೊಸಿಟರಿ ನಮೂದು ಕಂಡುಬಂದಿಲ�
 
 msgid "Spanned"
 msgstr "ವಿಸ್ತರಿಸಿದ"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "ಬೂಟ್‌ನಲ್ಲಿ ಪ್ರಾರಂಭಿಸು"
@@ -717,6 +912,9 @@ msgstr "ಸಿಸ್ಟಮ್ ಸ್ಕ್ಯಾನ್ ಮಾಡು"
 msgid "System Services"
 msgstr "ಸಿಸ್ಟಮ್ ಸೇವೆಗಳು"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "ತಾಪಮಾನಗಳು"
 
@@ -732,14 +930,29 @@ msgstr "GPU ಬಳಕೆ {}% ಮೀರಿದೆ."
 msgid "The amount of memory used is over {}%."
 msgstr "ಮೆಮೊರಿ ಬಳಕೆ {}% ಮೀರಿದೆ."
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "IP ವಿಳಾಸ ಮತ್ತು ಹೋಸ್ಟ್ ಹೆಸರು ಅಗತ್ಯವಿದೆ."
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "ಥೀಮ್"
 
 msgid "Time"
 msgstr "ಸಮಯ"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "ಶೀರ್ಷಿಕೆ ಪಟ್ಟಿಯಲ್ಲಿ ಡಬಲ್ ಕ್ಲಿಕ್"
@@ -749,6 +962,12 @@ msgstr "ಶೀರ್ಷಿಕೆ ಪಟ್ಟಿಯಲ್ಲಿ ಮಧ್ಯ ಕ
 
 msgid "Title bar right click"
 msgstr "ಶೀರ್ಷಿಕೆ ಪಟ್ಟಿಯಲ್ಲಿ ಬಲ ಕ್ಲಿಕ್"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "ಒಟ್ಟು {} · ಆಯ್ಕೆ {}"
@@ -768,6 +987,9 @@ msgstr "ಪ್ರಕಾರಗಳು"
 msgid "Types, URI and suites are required."
 msgstr "ಪ್ರಕಾರಗಳು, URI ಮತ್ತು ಸೂಟ್‌ಗಳು ಅಗತ್ಯವಿದೆ."
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "ಆಯ್ಕೆ ಮಾಡಿದವುಗಳನ್ನು ಅಸ್ಥಾಪಿಸು ({})"
 
@@ -779,6 +1001,12 @@ msgstr "{} ಪ್ಯಾಕೇಜ್ ಅಸ್ಥಾಪಿಸಲಾಗುತ್�
 
 msgid "Unit"
 msgstr "ಘಟಕ"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "ಉಳಿಸದ ಬದಲಾವಣೆಗಳು"
@@ -792,14 +1020,29 @@ msgstr "ಅಪ್‌ಲೋಡ್: {}/s  ಒಟ್ಟು: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "ಬಳಕೆದಾರ"
 
 msgid "Very hot"
 msgstr "ತುಂಬಾ ಬಿಸಿ"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "ವರ್ಚುವಲ್"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "ವಾಲ್‌ಪೇಪರ್"
@@ -819,8 +1062,14 @@ msgstr "ಒಳಗೆ (<)"
 msgid "Write: {}/s"
 msgstr "ಬರೆ: {}/s"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "ಜೂಮ್"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} ಖಾಲಿ)"
@@ -843,8 +1092,14 @@ msgstr "{} ಕಂಡುಬಂದಿವೆ"
 msgid "{} found, showing {}"
 msgstr "{} ಕಂಡುಬಂದಿವೆ, {} ತೋರಿಸಲಾಗುತ್ತಿದೆ"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "{} ನಿಮಿಷದ ಸರಾಸರಿ: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "ಇನ್ನೂ {} ಪ್ಯಾಕೇಜ್‌ಗಳು ನಿಮ್ಮ ಆಯ್ಕೆಯನ್ನು ಅವಲಂಬಿಸಿವೆ ಮತ್ತು ಅವುಗಳನ್ನೂ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ."
@@ -854,6 +1109,9 @@ msgstr "{} ಕಸದ ಬುಟ್ಟಿಗೆ ಸರಿಸಲಾಗಿದೆ."
 
 msgid "{} package(s) removed."
 msgstr "{} ಪ್ಯಾಕೇಜ್ ತೆಗೆದುಹಾಕಲಾಗಿದೆ."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "{} ಪ್ರಾರಂಭಿಸಲಾಗಿದೆ."

@@ -6,6 +6,9 @@ use super::fsutil::read_lines;
 pub struct MemoryInfo {
     pub mem_total: u64,
     pub mem_used: u64,
+    /// Estimate of what programs can still get without swapping
+    pub mem_available: u64,
+    pub cached: u64,
     pub swap_total: u64,
     pub swap_used: u64,
 }
@@ -24,6 +27,8 @@ pub fn read() -> MemoryInfo {
     MemoryInfo {
         mem_total: g("MemTotal"),
         mem_used: g("MemTotal").saturating_sub(g("MemFree") + g("Buffers") + cached),
+        mem_available: g("MemAvailable"),
+        cached: cached + g("Buffers"),
         swap_total: g("SwapTotal"),
         swap_used: g("SwapTotal").saturating_sub(g("SwapFree")),
     }

@@ -115,39 +115,61 @@ impl GpuInfo {
             return GpuStatus { available: true, name: "NVIDIA GPU".into(), asleep: true, ..Default::default() };
         }
 
-        let Ok(mut child) = Command::new("nvidia-smi")
-            .args(["--query-gpu=name,utilization.gpu,memory.used,memory.total,temperature.gpu", "--format=csv,noheader,nounits", "--id=0"])
-            .stdout(Stdio::piped())
-            .stderr(Stdio::null())
-            .spawn()
-        else {
+        let Some(out) = nvidia_smi("name,utilization.gpu,memory.used,memory.total,temperature.gpu", "0") else {
             return GpuStatus::default();
         };
-
-        // 3 s timeout
-        let start = Instant::now();
-        loop {
-            match child.try_wait() {
-                Ok(Some(_)) => break,
-                Ok(None) if start.elapsed() < Duration::from_secs(3) => std::thread::sleep(Duration::from_millis(20)),
-                _ => {
-                    let _ = child.kill();
-                    let _ = child.wait();
-                    return GpuStatus::default();
-                }
-            }
-        }
-        let Ok(out) = child.wait_with_output() else { return GpuStatus::default() };
-        if !out.status.success() {
-            return GpuStatus::default();
-        }
-        parse_nvidia(&String::from_utf8_lossy(&out.stdout))
+        parse_nvidia(&out)
             .map(|mut g| {
                 g.temp = g.temp.or_else(|| self.sysfs_temp());
                 g
             })
             .unwrap_or_default()
     }
+}
+
+/// One CSV line of `nvidia-smi --query-gpu`, without units. `id` is an index or a PCI address.
+fn nvidia_smi(fields: &str, id: &str) -> Option<String> {
+    let mut child = Command::new("nvidia-smi")
+        .args([&format!("--query-gpu={fields}"), "--format=csv,noheader,nounits", &format!("--id={id}")])
+        .stdout(Stdio::piped())
+        .stderr(Stdio::null())
+        .spawn()
+        .ok()?;
+    // 3 s timeout
+    let start = Instant::now();
+    loop {
+        match child.try_wait() {
+            Ok(Some(_)) => break,
+            Ok(None) if start.elapsed() < Duration::from_secs(3) => std::thread::sleep(Duration::from_millis(20)),
+            _ => {
+                let _ = child.kill();
+                let _ = child.wait();
+                return None;
+            }
+        }
+    }
+    let out = child.wait_with_output().ok()?;
+    out.status.success().then(|| String::from_utf8_lossy(&out.stdout).trim().to_string())
+}
+
+/// Values of `fields` for the NVIDIA card at a PCI address; None where the card has no value.
+/// Blocking. Wakes the card up: check that it isn't suspended first.
+pub fn nvidia_query(fields: &[&str], pci: &str) -> Option<Vec<Option<String>>> {
+    if !is_executable("nvidia-smi") {
+        return None;
+    }
+    let out = nvidia_smi(&fields.join(","), pci)?;
+    let v: Vec<Option<String>> = out
+        .split(',')
+        .map(str::trim)
+        .map(|f| (!f.is_empty() && !f.starts_with('[')).then(|| f.to_string()))
+        .collect();
+    (v.len() == fields.len()).then_some(v)
+}
+
+/// Temperature of a card from its hwmon sensor.
+pub fn card_temp(device: &std::path::Path) -> Option<f64> {
+    temps::pick(&temps::hwmon_temps(&temp_hwmon(device)?), &["edge", "gpu"])
 }
 
 fn parse_nvidia(s: &str) -> Option<GpuStatus> {

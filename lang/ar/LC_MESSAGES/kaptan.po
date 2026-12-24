@@ -75,20 +75,41 @@ msgstr "تطبيق"
 msgid "APT Repositories"
 msgstr "مستودعات APT"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "اسأل"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "العودة إلى الفئات"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "تصفح"
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "إلغاء"
 
 msgid "Case insensitive"
 msgstr "تجاهل حالة الأحرف"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "توسيط النوافذ الجديدة"
@@ -102,6 +123,9 @@ msgstr "تغيير الحالة"
 msgid "Chassis fan"
 msgstr "مروحة الهيكل"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "تنظيف"
 
@@ -110,6 +134,9 @@ msgstr "نقرة"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "انقر على قسم مُركَّب لعرضه في لوحة المعلومات."
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "إغلاق"
@@ -129,8 +156,17 @@ msgstr "المقارنة"
 msgid "Components"
 msgstr "المكونات"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "متابعة"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "المعالج"
@@ -159,6 +195,12 @@ msgstr "تنبيه استخدام المعالج (%)"
 msgid "Crash Reports"
 msgstr "تقارير الإنهيار"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "داكن"
 
@@ -186,6 +228,9 @@ msgstr "وضع خلفية سطح المكتب"
 msgid "Desktop Settings"
 msgstr "إعدادات سطح المكتب"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "المجلد"
 
@@ -201,6 +246,9 @@ msgstr "القراءة / الكتابة على القرص"
 msgid "Disk usage alert (%)"
 msgstr "تنبيه استخدام القرص (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "التوزيعة: {}"
 
@@ -212,6 +260,9 @@ msgstr "تنزيل"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "التنزيل: {}/ث  الإجمالي: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "مساحات عمل ديناميكية"
@@ -227,6 +278,9 @@ msgstr "تحرير المستودع"
 
 msgid "Edit Startup Application"
 msgstr "تحرير تطبيق بدء التشغيل"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "الفارغة فقط"
@@ -249,6 +303,12 @@ msgstr "يساوي (=)"
 msgid "Exactly (=)"
 msgstr "تمامًا (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "المراوح"
 
@@ -267,6 +327,9 @@ msgstr "أنظمة الملفات"
 msgid "Filter by name, user or PID"
 msgstr "تصفية حسب الاسم أو المستخدم أو PID"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "وضع التركيز"
 
@@ -275,6 +338,9 @@ msgstr "عام"
 
 msgid "Generic name"
 msgstr "الاسم العام"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "المعالج الرسومي"
@@ -297,6 +363,12 @@ msgstr "أكبر (>)"
 msgid "Group"
 msgstr "المجموعة"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "استخدام مرتفع للمعالج"
 
@@ -308,6 +380,9 @@ msgstr "استخدام مرتفع للمعالج الرسومي"
 
 msgid "High Memory Usage"
 msgstr "استخدام مرتفع للذاكرة"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "اسم المضيف"
@@ -324,6 +399,9 @@ msgstr "المضيفون"
 msgid "Hot"
 msgstr "ساخن"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "أيقونة"
 
@@ -333,8 +411,20 @@ msgstr "أيقونات ونص"
 msgid "Icons only"
 msgstr "أيقونات فقط"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "ثبّت zenity أو kdialog للتصفح، أو اكتب مسار المجلد."
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "عكس المطابقة"
@@ -351,6 +441,12 @@ msgstr "الاستمرار في علبة النظام"
 msgid "Kernel Release: {}"
 msgstr "إصدار النواة: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "لغة"
 
@@ -360,11 +456,26 @@ msgstr "فاتح"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "محسّن ومراقب نظام لينكس — نسخة من Stacer بلغة Rust. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "وضع خلفية شاشة القفل"
 
 msgid "Lower"
 msgstr "خفض"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "تكبير"
@@ -375,11 +486,20 @@ msgstr "تكبير أفقي"
 msgid "Maximize Vertically"
 msgstr "تكبير رأسي"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "الذاكرة"
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "الذاكرة"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "سجل الذاكرة"
@@ -393,6 +513,9 @@ msgstr "الذاكرة: {} من {}"
 msgid "Menu"
 msgstr "القائمة"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "المروحة الوسطى"
 
@@ -402,8 +525,17 @@ msgstr "تصغير"
 msgid "Minutes"
 msgstr "دقائق"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "معدّل"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "الفأرة"
@@ -431,6 +563,12 @@ msgstr "تطبيق بدء تشغيل جديد"
 
 msgid "Nice"
 msgstr "Nice"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "لم يُعثر على حزم."
@@ -492,14 +630,29 @@ msgstr "الذاكرة المخبئية للحزمة"
 msgid "Packages ({})"
 msgstr "الحزم ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "المسار"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "الأذونات"
 
 msgid "Platform: {}"
 msgstr "نظام التشغيل: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "العملية"
@@ -519,14 +672,29 @@ msgstr "خروج"
 msgid "Raise windows on click"
 msgstr "رفع النوافذ عند النقر"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "القراءة: {}/ث"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "التحديث كل {} ث"
 
 msgid "Regular expression"
 msgstr "تعبير نمطي"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "إزالة"
@@ -558,8 +726,14 @@ msgstr "المقيمة"
 msgid "Resources"
 msgstr "الموارد"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "قيد التشغيل"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "حفظ"
@@ -600,6 +774,9 @@ msgstr "إلغاء تحديد الكل"
 msgid "Select the search directory."
 msgstr "اختر مجلد البحث."
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "الخدمة"
 
@@ -639,14 +816,26 @@ msgstr "الحجم"
 msgid "Sleeping"
 msgstr "في وضع السكون"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "متساهل"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "أصغر (<)"
 
 msgid "Snap Packages ({})"
 msgstr "حزم Snap ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "الشيفرة المصدرية"
@@ -656,6 +845,12 @@ msgstr "لم يُعثر على مدخل المستودع"
 
 msgid "Spanned"
 msgstr "ممتد"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "عند الإقلاع"
@@ -717,6 +912,9 @@ msgstr "فحص النظام"
 msgid "System Services"
 msgstr "خدمات النظام"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "درجات الحرارة"
 
@@ -732,14 +930,29 @@ msgstr "تجاوز استخدام المعالج الرسومي {}%."
 msgid "The amount of memory used is over {}%."
 msgstr "تجاوز استخدام الذاكرة {}%."
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "حقلا عنوان IP واسم المضيف مطلوبان."
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "السمة"
 
 msgid "Time"
 msgstr "الوقت"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "النقر المزدوج على شريط العنوان"
@@ -749,6 +962,12 @@ msgstr "النقر الأوسط على شريط العنوان"
 
 msgid "Title bar right click"
 msgstr "النقر الأيمن على شريط العنوان"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "الإجمالي {} · المحدد {}"
@@ -768,6 +987,9 @@ msgstr "الأنواع"
 msgid "Types, URI and suites are required."
 msgstr "الأنواع وURI والإصدارات مطلوبة."
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "إلغاء تثبيت المحدد ({})"
 
@@ -779,6 +1001,12 @@ msgstr "جارٍ إلغاء تثبيت {} حزمة…"
 
 msgid "Unit"
 msgstr "الوحدة"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "تغييرات غير محفوظة"
@@ -792,14 +1020,29 @@ msgstr "الرفع: {}/ث  الإجمالي: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "المستخدم"
 
 msgid "Very hot"
 msgstr "ساخن جدًا"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "الافتراضية"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "الخلفية"
@@ -819,8 +1062,14 @@ msgstr "خلال (<)"
 msgid "Write: {}/s"
 msgstr "الكتابة: {}/ث"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "تكبير"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} متاح)"
@@ -843,8 +1092,14 @@ msgstr "تم العثور على {}"
 msgid "{} found, showing {}"
 msgstr "تم العثور على {}، يُعرض {}"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "متوسط {} دقيقة: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "{} حزمة أخرى تعتمد على اختيارك وستُزال أيضًا."
@@ -854,6 +1109,9 @@ msgstr "تم نقل {} إلى المهملات."
 
 msgid "{} package(s) removed."
 msgstr "تمت إزالة {} حزمة."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "تم تشغيل {}."

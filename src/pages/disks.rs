@@ -1,10 +1,19 @@
 //! "All disks" dialog opened from the dashboard DISK gauge.
 
-use super::{model, strings};
-use crate::core::{blockdev, format};
+use super::hardware::{find_smart, health_text, hours_text};
+use super::{model, spawn, strings};
+use crate::core::smart::Smart;
+use crate::core::{blockdev, format, smart};
 use crate::i18n::{tr, trf};
 use crate::{AppWindow, Dashboard, DiskRow, Settings};
 use slint::{ComponentHandle, Model};
+use std::cell::RefCell;
+use std::collections::HashMap;
+
+thread_local! {
+    /// Health data for the disk headers, read when the dialog opens
+    static SMART: RefCell<HashMap<String, Smart>> = RefCell::new(HashMap::new());
+}
 
 pub fn setup(ui: &AppWindow) {
     let g = ui.global::<Dashboard>();
@@ -14,6 +23,10 @@ pub fn setup(ui: &AppWindow) {
         if let Some(ui) = weak.upgrade() {
             render(&ui);
             ui.global::<Dashboard>().set_disks_open(true);
+            spawn(&ui, smart::udisks, |ui, known| {
+                SMART.set(known);
+                render(&ui);
+            });
         }
     });
 
@@ -49,12 +62,23 @@ fn render(ui: &AppWindow) {
     let current = current_disk(ui);
     let mut rows = Vec::new();
     for d in blockdev::list() {
+        let info = SMART.with_borrow(|known| find_smart(&d, known));
+        let (health, health_level) = match &info {
+            Some(s) => {
+                let (text, level) = health_text(s.health());
+                let hours = s.power_on_hours.map(|h| format!(" · {}", hours_text(h))).unwrap_or_default();
+                (format!("{}: {text}{hours}", tr("Health")), level as i32)
+            }
+            None => Default::default(),
+        };
         rows.push(DiskRow {
             is_disk: true,
             title: if d.model.is_empty() { d.name.clone() } else { d.model.clone() }.into(),
             subtitle: format!("/dev/{} · {}", d.name, d.kind).into(),
             size: format::bytes(d.size).into(),
             percent: -1.0,
+            health: health.into(),
+            health_level,
             ..Default::default()
         });
         for p in &d.parts {
@@ -94,6 +118,7 @@ fn render(ui: &AppWindow) {
                 percent,
                 mount: mount.into(),
                 depth: p.depth as i32,
+                ..Default::default()
             });
         }
     }

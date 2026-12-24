@@ -12,7 +12,7 @@ Web sitesi: [www.anadolupanteri.org.tr](https://www.anadolupanteri.org.tr) ·
 
 | Sayfa | Ne yapar |
 |---|---|
-| Gösterge Paneli | İşlemci, bellek, disk ve GPU göstergeleri, ağ hızı, fan devirleri, sistem bilgisi, işlemci ve GPU sıcaklık göstergeleri (soğuk / sıcak / çok sıcak bölgeleri) |
+| Gösterge Paneli | İşlemci, bellek, disk ve GPU göstergeleri, ağ hızı, fan devirleri, sistem bilgisi, işlemci ve GPU sıcaklık göstergeleri (soğuk / sıcak / çok sıcak bölgeleri). Göstergeye tıklayınca donanım ayrıntıları açılır: işlemci, anakart, bellek modülleri, ekran kartları, disk sağlığı, çalışma süresi ve seri numaraları |
 | Kaynaklar | 60 saniyelik geçmiş grafikleri: çekirdek başına işlemci, yük ortalamaları, bellek/takas, GPU/VRAM, ağ, disk G/Ç; dosya sistemi kullanımı |
 | İşlemler | Sıralanabilir, süzülebilir işlem listesi; işlem sonlandırma (gerekirse `pkexec` ile) |
 | Başlangıç Uygulamaları | `~/.config/autostart` girdilerini etkinleştirme, devre dışı bırakma, ekleme, düzenleme ve silme |

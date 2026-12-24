@@ -26,10 +26,12 @@ pub struct BlockDisk {
     pub size: u64,
     /// "NVMe SSD", "SSD", "HDD", "USB"
     pub kind: String,
+    pub serial: String,
+    pub firmware: String,
     pub parts: Vec<Partition>,
 }
 
-const COLUMNS: &str = "NAME,MODEL,SIZE,TYPE,FSTYPE,LABEL,MOUNTPOINTS,FSUSED,FSSIZE,FSAVAIL,TRAN,ROTA,RM";
+const COLUMNS: &str = "NAME,MODEL,SIZE,TYPE,FSTYPE,LABEL,MOUNTPOINTS,FSUSED,FSSIZE,FSAVAIL,TRAN,ROTA,RM,SERIAL,REV";
 
 pub fn list() -> Vec<BlockDisk> {
     let out = exec("lsblk", &["-J", "-b", "-o", COLUMNS]).unwrap_or_default();
@@ -73,6 +75,8 @@ fn parse(json: &str) -> Vec<BlockDisk> {
                 model: text(&d["model"]),
                 size: num(&d["size"]).unwrap_or(0),
                 kind: kind.into(),
+                serial: text(&d["serial"]),
+                firmware: text(&d["rev"]),
                 parts,
             }
         })

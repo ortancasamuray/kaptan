@@ -75,20 +75,41 @@ msgstr "Verkställ"
 msgid "APT Repositories"
 msgstr "APT-förråd"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "Fråga"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "Tillbaka till kategorierna"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "Bläddra.."
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "Avbryt"
 
 msgid "Case insensitive"
 msgstr "Skiftlägesokänslig"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "Centrera nya fönster"
@@ -102,6 +123,9 @@ msgstr "Ändrad (status)"
 msgid "Chassis fan"
 msgstr "Chassifläkt"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "Rensa"
 
@@ -110,6 +134,9 @@ msgstr "Klick"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "Klicka på en monterad partition för att visa den på instrumentpanelen."
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "Stäng"
@@ -129,8 +156,17 @@ msgstr "Jämförelse"
 msgid "Components"
 msgstr "Komponenter"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "Fortsätt"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "CPU"
@@ -159,6 +195,12 @@ msgstr "Varning för CPU-användning (%)"
 msgid "Crash Reports"
 msgstr "Kraschrapporter"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "Mörkt"
 
@@ -186,6 +228,9 @@ msgstr "Skrivbordets bakgrundsläge"
 msgid "Desktop Settings"
 msgstr "Skrivbordsinställningar"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "Katalog"
 
@@ -201,6 +246,9 @@ msgstr "Disk läsning / skrivning"
 msgid "Disk usage alert (%)"
 msgstr "Varning för diskanvändning (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "Distribution: {}"
 
@@ -212,6 +260,9 @@ msgstr "Ladda ner"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "Nedladdning: {}/s  Totalt: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "Dynamiska arbetsytor"
@@ -227,6 +278,9 @@ msgstr "Redigera förråd"
 
 msgid "Edit Startup Application"
 msgstr "Redigera uppstartsprogram"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "Endast tomma"
@@ -249,6 +303,12 @@ msgstr "Lika med (=)"
 msgid "Exactly (=)"
 msgstr "Exakt (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "FLÄKTAR"
 
@@ -267,6 +327,9 @@ msgstr "Filsystem"
 msgid "Filter by name, user or PID"
 msgstr "Filtrera efter namn, användare eller PID"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "Fokusläge"
 
@@ -275,6 +338,9 @@ msgstr "Allmänt"
 
 msgid "Generic name"
 msgstr "Generiskt namn"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "Större (>)"
 msgid "Group"
 msgstr "Grupp"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "Hög CPU-belastning"
 
@@ -308,6 +380,9 @@ msgstr "Hög GPU-användning"
 
 msgid "High Memory Usage"
 msgstr "Hög minnesanvändning"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "Värdnamn"
@@ -324,6 +399,9 @@ msgstr "Värdar"
 msgid "Hot"
 msgstr "Varm"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "Ikon"
 
@@ -333,8 +411,20 @@ msgstr "Ikoner och text"
 msgid "Icons only"
 msgstr "Endast ikoner"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "Installera zenity eller kdialog för att bläddra, eller skriv sökvägen till mappen."
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "Invertera matchning"
@@ -351,6 +441,12 @@ msgstr "Fortsätt i aktivitetsfältet"
 msgid "Kernel Release: {}"
 msgstr "Linux-kärna: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "Språk"
 
@@ -360,11 +456,26 @@ msgstr "Ljust"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Systemoptimerare och övervakare för Linux — en Rust-version av Stacer. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "Låsskärmens bakgrundsläge"
 
 msgid "Lower"
 msgstr "Lägre"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "Maximera"
@@ -375,11 +486,20 @@ msgstr "Maximera horisontellt"
 msgid "Maximize Vertically"
 msgstr "Maximera vertikalt"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "Minne"
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "MINNE"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "Minneshistorik"
@@ -393,6 +513,9 @@ msgstr "Minne: {} av {}"
 msgid "Menu"
 msgstr "Meny"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "Mittfläkt"
 
@@ -402,8 +525,17 @@ msgstr "Minimera"
 msgid "Minutes"
 msgstr "Minuter"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "Ändrad"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "Mus"
@@ -431,6 +563,12 @@ msgstr "Nytt uppstartsprogram"
 
 msgid "Nice"
 msgstr "Prioritet"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "Inga paket hittades."
@@ -492,14 +630,29 @@ msgstr "Paketcache"
 msgid "Packages ({})"
 msgstr "Paket ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "Sökväg"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "Rättigheter"
 
 msgid "Platform: {}"
 msgstr "Plattform: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "Process"
@@ -519,14 +672,29 @@ msgstr "Avsluta"
 msgid "Raise windows on click"
 msgstr "Höj fönster vid klick"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "Läsning: {}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "Uppdatera var {} s"
 
 msgid "Regular expression"
 msgstr "Reguljärt uttryck"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "Ta bort"
@@ -558,8 +726,14 @@ msgstr "Resident"
 msgid "Resources"
 msgstr "Resurser"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "Körs"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "Spara"
@@ -600,6 +774,9 @@ msgstr "Avmarkera alla"
 msgid "Select the search directory."
 msgstr "Välj sökkatalog."
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "Tjänst"
 
@@ -639,14 +816,26 @@ msgstr "Storlek"
 msgid "Sleeping"
 msgstr "Viloläge"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "Slarvig"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "Mindre (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Snap-paket ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "Källkod"
@@ -656,6 +845,12 @@ msgstr "förrådspost hittades inte"
 
 msgid "Spanned"
 msgstr "Mosaik"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "Vid uppstart"
@@ -717,6 +912,9 @@ msgstr "Genomsök systemet"
 msgid "System Services"
 msgstr "Systemtjänster"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "TEMPERATURER"
 
@@ -732,14 +930,29 @@ msgstr "GPU-användningen överstiger {}%."
 msgid "The amount of memory used is over {}%."
 msgstr "Minnesanvändningen överstiger {}%."
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "Fälten IP-adress och värdnamn är obligatoriska."
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "Tema"
 
 msgid "Time"
 msgstr "Tid"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "Dubbelklick på namnlisten"
@@ -749,6 +962,12 @@ msgstr "Mittenklick på namnlisten"
 
 msgid "Title bar right click"
 msgstr "Högerklick på namnlisten"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "Totalt {} · markerat {}"
@@ -768,6 +987,9 @@ msgstr "Typer"
 msgid "Types, URI and suites are required."
 msgstr "Typer, URI och sviter är obligatoriska."
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "Avinstallera markerade ({})"
 
@@ -779,6 +1001,12 @@ msgstr "Avinstallerar {} paket…"
 
 msgid "Unit"
 msgstr "Enhet"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "Osparade ändringar"
@@ -792,14 +1020,29 @@ msgstr "Uppladdning: {}/s  Totalt: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "Användare"
 
 msgid "Very hot"
 msgstr "Mycket varm"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "Virtuellt"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "Skrivbordsbakgrund"
@@ -819,8 +1062,14 @@ msgstr "Inom (<)"
 msgid "Write: {}/s"
 msgstr "Skrivning: {}/s"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "Zooma"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  ({} ledigt)"
@@ -843,8 +1092,14 @@ msgstr "{} hittades"
 msgid "{} found, showing {}"
 msgstr "{} hittades, visar {}"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "{} minut(er) medelvärde: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "Ytterligare {} paket beror på ditt val och tas också bort."
@@ -854,6 +1109,9 @@ msgstr "{} flyttad till papperskorgen."
 
 msgid "{} package(s) removed."
 msgstr "{} paket borttagna."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "{} startad."

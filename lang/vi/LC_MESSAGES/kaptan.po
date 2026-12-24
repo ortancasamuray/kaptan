@@ -75,20 +75,41 @@ msgstr "Áp dụng"
 msgid "APT Repositories"
 msgstr "Kho APT"
 
+msgid "Architecture"
+msgstr ""
+
 msgid "Ask"
 msgstr "Hỏi"
+
+msgid "Available"
+msgstr ""
 
 msgid "Back to categories"
 msgstr "Quay lại danh mục"
 
+msgid "Base clock"
+msgstr ""
+
+msgid "BIOS"
+msgstr ""
+
+msgid "BIOS date"
+msgstr ""
+
 msgid "Browse"
 msgstr "Duyệt"
+
+msgid "Cache"
+msgstr ""
 
 msgid "Cancel"
 msgstr "Hủy"
 
 msgid "Case insensitive"
 msgstr "Không phân biệt hoa thường"
+
+msgid "Caution"
+msgstr ""
 
 msgid "Center new windows"
 msgstr "Đặt cửa sổ mới ở giữa"
@@ -102,6 +123,9 @@ msgstr "Thay đổi trạng thái"
 msgid "Chassis fan"
 msgstr "Quạt thùng máy"
 
+msgid "Chip"
+msgstr ""
+
 msgid "Clean"
 msgstr "Dọn dẹp"
 
@@ -110,6 +134,9 @@ msgstr "Nhấn"
 
 msgid "Click a mounted partition to show it on the dashboard."
 msgstr "Nhấn vào một phân vùng đã gắn để hiển thị nó trên bảng điều khiển."
+
+msgid "Clock and temperature"
+msgstr ""
 
 msgid "Close"
 msgstr "Đóng"
@@ -129,8 +156,17 @@ msgstr "So sánh"
 msgid "Components"
 msgstr "Thành phần"
 
+msgid "Computer"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
 msgid "Continue"
 msgstr "Tiếp tục"
+
+msgid "Cores / Threads"
+msgstr ""
 
 msgid "CPU"
 msgstr "CPU"
@@ -159,6 +195,12 @@ msgstr "Cảnh báo sử dụng CPU (%)"
 msgid "Crash Reports"
 msgstr "Báo Cáo Lỗi"
 
+msgid "Current clock"
+msgstr ""
+
+msgid "Current clock (average)"
+msgstr ""
+
 msgid "Dark"
 msgstr "Tối"
 
@@ -186,6 +228,9 @@ msgstr "Chế độ ảnh nền màn hình"
 msgid "Desktop Settings"
 msgstr "Cài đặt màn hình nền"
 
+msgid "Details"
+msgstr ""
+
 msgid "Directory"
 msgstr "Thư mục"
 
@@ -201,6 +246,9 @@ msgstr "Đọc / ghi ổ đĩa"
 msgid "Disk usage alert (%)"
 msgstr "Cảnh báo sử dụng ổ đĩa (%)"
 
+msgid "Disks"
+msgstr ""
+
 msgid "Distribution: {}"
 msgstr "Phiên Bản: {}"
 
@@ -212,6 +260,9 @@ msgstr "Tải Xuống"
 
 msgid "Download: {}/s  Total: {}"
 msgstr "Tải xuống: {}/s  Tổng: {}"
+
+msgid "Driver"
+msgstr ""
 
 msgid "Dynamic workspaces"
 msgstr "Không gian làm việc động"
@@ -227,6 +278,9 @@ msgstr "Sửa kho"
 
 msgid "Edit Startup Application"
 msgstr "Sửa ứng dụng khởi động"
+
+msgid "Empty"
+msgstr ""
 
 msgid "Empty only"
 msgstr "Chỉ mục trống"
@@ -249,6 +303,12 @@ msgstr "Bằng (=)"
 msgid "Exactly (=)"
 msgstr "Chính xác (=)"
 
+msgid "Failing: back up your data"
+msgstr ""
+
+msgid "Family / Model / Stepping"
+msgstr ""
+
 msgid "FANS"
 msgstr "QUẠT"
 
@@ -267,6 +327,9 @@ msgstr "Hệ thống tệp"
 msgid "Filter by name, user or PID"
 msgstr "Lọc theo tên, người dùng hoặc PID"
 
+msgid "Firmware"
+msgstr ""
+
 msgid "Focus mode"
 msgstr "Chế độ tiêu điểm"
 
@@ -275,6 +338,9 @@ msgstr "CHUNG"
 
 msgid "Generic name"
 msgstr "Tên chung"
+
+msgid "Good"
+msgstr ""
 
 msgid "GPU"
 msgstr "GPU"
@@ -297,6 +363,12 @@ msgstr "Lớn hơn (>)"
 msgid "Group"
 msgstr "Nhóm"
 
+msgid "Hardware Details"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
 msgid "High CPU Usage"
 msgstr "Sử dụng CPU cao"
 
@@ -308,6 +380,9 @@ msgstr "Sử dụng GPU cao"
 
 msgid "High Memory Usage"
 msgstr "Sử dụng bộ nhớ cao"
+
+msgid "Highest clock"
+msgstr ""
 
 msgid "Hostname"
 msgstr "Tên máy"
@@ -324,6 +399,9 @@ msgstr "Máy chủ"
 msgid "Hot"
 msgstr "Nóng"
 
+msgid "Hybrid design"
+msgstr ""
+
 msgid "Icon"
 msgstr "Biểu tượng"
 
@@ -333,8 +411,20 @@ msgstr "Biểu tượng và chữ"
 msgid "Icons only"
 msgstr "Chỉ biểu tượng"
 
+msgid "In use"
+msgstr ""
+
+msgid "Install the smartmontools package to read this disk."
+msgstr ""
+
 msgid "Install zenity or kdialog to browse, or type the directory path."
 msgstr "Cài đặt zenity hoặc kdialog để duyệt, hoặc nhập đường dẫn thư mục."
+
+msgid "Installed"
+msgstr ""
+
+msgid "Instruction sets"
+msgstr ""
 
 msgid "Invert match"
 msgstr "Đảo ngược khớp"
@@ -351,6 +441,12 @@ msgstr "Tiếp tục chạy trong khay hệ thống"
 msgid "Kernel Release: {}"
 msgstr "Phiên Bản Kernel: {}"
 
+msgid "L1 data"
+msgstr ""
+
+msgid "L1 instructions"
+msgstr ""
+
 msgid "Language"
 msgstr "Ngôn Ngữ"
 
@@ -360,11 +456,26 @@ msgstr "Sáng"
 msgid "Linux system optimizer and monitor — a Rust port of Stacer. GPL-3.0"
 msgstr "Trình tối ưu và giám sát hệ thống Linux — bản Rust của Stacer. GPL-3.0"
 
+msgid "Load average (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
 msgid "Lock screen background mode"
 msgstr "Chế độ ảnh nền màn hình khóa"
 
 msgid "Lower"
 msgstr "Hạ xuống"
+
+msgid "Lowest clock"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Manufacturer"
+msgstr ""
 
 msgid "Maximize"
 msgstr "Phóng to"
@@ -375,11 +486,20 @@ msgstr "Phóng to theo chiều ngang"
 msgid "Maximize Vertically"
 msgstr "Phóng to theo chiều dọc"
 
+msgid "Media errors"
+msgstr ""
+
 msgid "Mem"
 msgstr "B.nhớ"
 
+msgid "Memory"
+msgstr ""
+
 msgid "MEMORY"
 msgstr "RAM"
+
+msgid "Memory clock"
+msgstr ""
 
 msgid "Memory History"
 msgstr "Lịch sử bộ nhớ"
@@ -393,6 +513,9 @@ msgstr "Bộ nhớ: {} / {}"
 msgid "Menu"
 msgstr "Menu"
 
+msgid "Microcode"
+msgstr ""
+
 msgid "Middle fan"
 msgstr "Quạt giữa"
 
@@ -402,8 +525,17 @@ msgstr "Thu nhỏ"
 msgid "Minutes"
 msgstr "Phút"
 
+msgid "Model"
+msgstr ""
+
 msgid "Modified"
 msgstr "Đã sửa đổi"
+
+msgid "Monitors"
+msgstr ""
+
+msgid "Most the board supports"
+msgstr ""
 
 msgid "Mouse"
 msgstr "Chuột"
@@ -431,6 +563,12 @@ msgstr "Ứng dụng khởi động mới"
 
 msgid "Nice"
 msgstr "Tốt"
+
+msgid "No"
+msgstr ""
+
+msgid "No graphics card was found."
+msgstr ""
 
 msgid "No packages found."
 msgstr "Không tìm thấy gói nào."
@@ -492,14 +630,29 @@ msgstr "Bộ Nhớ Tạm Gói"
 msgid "Packages ({})"
 msgstr "Gói ({})"
 
+msgid "Part number"
+msgstr ""
+
 msgid "Path"
 msgstr "Đường dẫn"
+
+msgid "PCI address"
+msgstr ""
+
+msgid "Pending sectors"
+msgstr ""
 
 msgid "Permissions"
 msgstr "Quyền"
 
 msgid "Platform: {}"
 msgstr "Nền Tảng: {}"
+
+msgid "Power draw"
+msgstr ""
+
+msgid "Power profile"
+msgstr ""
 
 msgid "Process"
 msgstr "Tiến Trình"
@@ -519,14 +672,29 @@ msgstr "Thoát"
 msgid "Raise windows on click"
 msgstr "Đưa cửa sổ lên trên khi nhấn"
 
+msgid "Ranks"
+msgstr ""
+
+msgid "Read health data"
+msgstr ""
+
 msgid "Read: {}/s"
 msgstr "Đọc: {}/s"
+
+msgid "Reading the health and hours of this disk needs the administrator password."
+msgstr ""
+
+msgid "Reallocated sectors"
+msgstr ""
 
 msgid "Refresh every {} s"
 msgstr "Làm mới mỗi {} giây"
 
 msgid "Regular expression"
 msgstr "Biểu thức chính quy"
+
+msgid "Remaining life"
+msgstr ""
 
 msgid "Remove"
 msgstr "Gỡ bỏ"
@@ -558,8 +726,14 @@ msgstr "Thường trú"
 msgid "Resources"
 msgstr "Biểu Đồ Tài Nguyên"
 
+msgid "Rotation speed"
+msgstr ""
+
 msgid "Running"
 msgstr "Đang chạy"
+
+msgid "Running at"
+msgstr ""
 
 msgid "Save"
 msgstr "Lưu"
@@ -600,6 +774,9 @@ msgstr "Bỏ chọn tất cả"
 msgid "Select the search directory."
 msgstr "Hãy chọn thư mục tìm kiếm."
 
+msgid "Serial number"
+msgstr ""
+
 msgid "Service"
 msgstr "Dịch vụ"
 
@@ -639,14 +816,26 @@ msgstr "Kích Cỡ"
 msgid "Sleeping"
 msgstr "Đang ngủ"
 
+msgid "Sleeping to save power. More details are shown while it is in use."
+msgstr ""
+
 msgid "Sloppy"
 msgstr "Lỏng"
+
+msgid "Slot {}"
+msgstr ""
+
+msgid "Slots in use"
+msgstr ""
 
 msgid "Smaller (<)"
 msgstr "Nhỏ hơn (<)"
 
 msgid "Snap Packages ({})"
 msgstr "Gói Snap ({})"
+
+msgid "Sockets"
+msgstr ""
 
 msgid "Source code"
 msgstr "Mã nguồn"
@@ -656,6 +845,12 @@ msgstr "không tìm thấy mục kho"
 
 msgid "Spanned"
 msgstr "Trải rộng"
+
+msgid "Spare blocks"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
 
 msgid "Start at boot"
 msgstr "Khi khởi động"
@@ -717,6 +912,9 @@ msgstr "Quét hệ thống"
 msgid "System Services"
 msgstr "Dịch vụ hệ thống"
 
+msgid "Temperature"
+msgstr ""
+
 msgid "TEMPERATURES"
 msgstr "NHIỆT ĐỘ"
 
@@ -732,14 +930,29 @@ msgstr "Mức sử dụng GPU vượt quá {}%."
 msgid "The amount of memory used is over {}%."
 msgstr "Mức sử dụng bộ nhớ vượt quá {}%."
 
+msgid "The disk's health data could not be read."
+msgstr ""
+
 msgid "The IP address and hostname fields are required."
 msgstr "Địa chỉ IP và tên máy là bắt buộc."
+
+msgid "The system does not report the memory modules."
+msgstr ""
 
 msgid "Theme"
 msgstr "Chủ đề"
 
 msgid "Time"
 msgstr "Thời gian"
+
+msgid "Time in use"
+msgstr ""
+
+msgid "Time overheated"
+msgstr ""
+
+msgid "Times switched on"
+msgstr ""
 
 msgid "Title bar double click"
 msgstr "Nhấn đúp thanh tiêu đề"
@@ -749,6 +962,12 @@ msgstr "Nhấn chuột giữa thanh tiêu đề"
 
 msgid "Title bar right click"
 msgstr "Nhấn chuột phải thanh tiêu đề"
+
+msgid "Total read"
+msgstr ""
+
+msgid "Total written"
+msgstr ""
 
 msgid "Total {} · selected {}"
 msgstr "Tổng {} · đã chọn {}"
@@ -768,6 +987,9 @@ msgstr "Các loại"
 msgid "Types, URI and suites are required."
 msgstr "Loại, URI và bản phát hành là bắt buộc."
 
+msgid "Uncorrectable sectors"
+msgstr ""
+
 msgid "Uninstall Selected ({})"
 msgstr "Gỡ cài đặt mục đã chọn ({})"
 
@@ -779,6 +1001,12 @@ msgstr "Đang gỡ cài đặt {} gói…"
 
 msgid "Unit"
 msgstr "Đơn vị"
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unsafe shutdowns"
+msgstr ""
 
 msgid "Unsaved changes"
 msgstr "Thay đổi chưa lưu"
@@ -792,14 +1020,29 @@ msgstr "Tải lên: {}/s  Tổng: {}"
 msgid "URI"
 msgstr "URI"
 
+msgid "Usable"
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
 msgid "User"
 msgstr "Người Dùng"
 
 msgid "Very hot"
 msgstr "Rất nóng"
 
+msgid "Video BIOS"
+msgstr ""
+
+msgid "Video memory"
+msgstr ""
+
 msgid "Virtual"
 msgstr "Ảo"
+
+msgid "Virtualization"
+msgstr ""
 
 msgid "Wallpaper"
 msgstr "Hình nền"
@@ -819,8 +1062,14 @@ msgstr "Trong vòng (<)"
 msgid "Write: {}/s"
 msgstr "Ghi: {}/s"
 
+msgid "Yes"
+msgstr ""
+
 msgid "Zoom"
 msgstr "Thu phóng"
+
+msgid "{} (up to {})"
+msgstr ""
 
 msgid "{} / {}  ({} free)"
 msgstr "{} / {}  (còn trống {})"
@@ -843,8 +1092,14 @@ msgstr "Tìm thấy {}"
 msgid "{} found, showing {}"
 msgstr "Tìm thấy {}, hiển thị {}"
 
+msgid "{} hours ({} days)"
+msgstr ""
+
 msgid "{} minute average: {}"
 msgstr "Trung bình {} phút: {}"
+
+msgid "{} minutes"
+msgstr ""
 
 msgid "{} more package(s) depend on your selection and will be removed too."
 msgstr "Thêm {} gói phụ thuộc vào lựa chọn của bạn và cũng sẽ bị gỡ bỏ."
@@ -854,6 +1109,9 @@ msgstr "Đã chuyển {} vào thùng rác."
 
 msgid "{} package(s) removed."
 msgstr "Đã gỡ bỏ {} gói."
+
+msgid "{} performance threads, {} efficiency threads"
+msgstr ""
 
 msgid "{} started."
 msgstr "Đã khởi động {}."
