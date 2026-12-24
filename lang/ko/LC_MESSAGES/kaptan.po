@@ -363,6 +363,9 @@ msgstr "큼 (>)"
 msgid "Group"
 msgstr "그룹"
 
+msgid "Hard disks do not report their remaining life. The estimate uses the maker's scores for hours in use and head loads; it does not predict a sudden failure."
+msgstr ""
+
 msgid "Hardware Details"
 msgstr ""
 
@@ -594,6 +597,9 @@ msgstr "없음"
 msgid "Not mounted"
 msgstr "마운트되지 않음"
 
+msgid "Not reported by this disk"
+msgstr ""
+
 msgid "Nothing selected."
 msgstr "선택된 항목이 없습니다."
 
@@ -694,6 +700,9 @@ msgid "Regular expression"
 msgstr "정규 표현식"
 
 msgid "Remaining life"
+msgstr ""
+
+msgid "Remaining life (estimate)"
 msgstr ""
 
 msgid "Remove"

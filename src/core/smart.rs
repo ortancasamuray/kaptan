@@ -17,6 +17,9 @@ pub struct Smart {
     pub temp: Option<f64>,
     /// Remaining rated endurance of an SSD in percent
     pub life_left: Option<i64>,
+    /// Hard disks report no endurance. This is the lowest of the maker's own scores for hours in
+    /// use, starts and head loads, which count down from 100: an estimate, not a measurement.
+    pub wear_score: Option<i64>,
     pub written: Option<u64>,
     pub read: Option<u64>,
     /// Sectors (hard disks and SATA SSDs)
@@ -71,6 +74,13 @@ impl Smart {
             .find_map(|n| attrs.iter().find(|a| a.name == *n))
             .map(|a| a.value)
             .filter(|v| (0..=100).contains(v));
+        // start/stop count, power-on hours, power cycles, load cycles
+        let score = |id: u64| attrs.iter().find(|a| a.id == id).map(|a| a.value).filter(|v| (1..=100).contains(v));
+        // Some makers never lower the hours score; the rest take about a point per 400-900 hours.
+        let counts_hours = |s: &i64| *s < 100 || self.power_on_hours.is_some_and(|h| h < 1000);
+        self.wear_score = score(9)
+            .filter(counts_hours)
+            .map(|hours| [4, 12, 193].into_iter().filter_map(score).fold(hours, i64::min));
     }
 }
 
@@ -193,14 +203,24 @@ pub fn has_smartctl() -> bool {
     smartctl_path().is_some()
 }
 
+/// $1: smartctl, $2: device. Some USB bridges only pass the 12-byte form of the SMART commands,
+/// while smartctl tries the 16-byte one; bit 1 of its exit code says the disk did not answer.
+/// Both attempts run in one shell so that the password is asked once.
+const READ_SCRIPT: &str = r#"out=$("$1" --json --all "$2"); code=$?
+if [ $((code & 2)) -ne 0 ]; then
+  retry=$("$1" -d sat,12 --json --all "$2"); code=$?
+  [ $((code & 3)) -eq 0 ] && out=$retry
+fi
+printf '%s\n' "$out""#;
+
 /// Read a disk ("sda") with `pkexec smartctl` (password prompt). Blocking.
 pub fn smartctl(name: &str) -> Result<Smart, String> {
     let bin = smartctl_path().ok_or("smartctl not found")?;
     // The exit code is a bit mask that is also set for worn disks: judge by the output.
-    parse_smartctl(&exec("pkexec", &[bin, "--json", "--all", &format!("/dev/{name}")])?)
+    parse_smartctl(&exec("pkexec", &["/bin/sh", "-c", READ_SCRIPT, "sh", bin, &format!("/dev/{name}")])?)
 }
 
-/// Err("") when there is no output (password prompt dismissed).
+/// Err("") when there is no output (password prompt dismissed) or no reason was given.
 fn parse_smartctl(json: &str) -> Result<Smart, String> {
     let v: Value = serde_json::from_str(json).map_err(|_| String::new())?;
     let n = |x: &Value| x.as_u64();
@@ -239,7 +259,7 @@ fn parse_smartctl(json: &str) -> Result<Smart, String> {
     }
     if s.passed.is_none() && s.power_on_hours.is_none() {
         let msg = v["smartctl"]["messages"].as_array().into_iter().flatten().filter_map(|m| m["string"].as_str()).collect::<Vec<_>>().join("\n");
-        return Err(if msg.is_empty() { "SMART not supported".into() } else { msg });
+        return Err(msg);
     }
     Ok(s)
 }
@@ -284,6 +304,20 @@ mod tests {
     }
 
     #[test]
+    fn hdd_wear_score() {
+        let read = |hours: u64, score: i64| {
+            let j = format!(r#"{{"smart_status":{{"passed":true}},"power_on_time":{{"hours":{hours}}},"ata_smart_attributes":{{"table":[
+                {{"id":9,"name":"Power_On_Hours","value":{score},"raw":{{"value":{hours}}}}},
+                {{"id":193,"name":"Load_Cycle_Count","value":99,"raw":{{"value":18767}}}}]}}}}"#);
+            parse_smartctl(&j).unwrap().wear_score
+        };
+        assert_eq!(read(5319, 87), Some(87));
+        assert_eq!(read(200, 100), Some(99), "a load cycle score can be the lowest");
+        assert_eq!(read(30000, 100), None, "the maker does not count hours");
+        assert_eq!(read(30000, 200), None, "another scale");
+    }
+
+    #[test]
     fn smartctl_sata_ssd() {
         let j = r#"{"smart_status":{"passed":true},"logical_block_size":512,"ata_smart_attributes":{"table":[
             {"id":177,"name":"Wear_Leveling_Count","value":93,"raw":{"value":120}},
@@ -291,6 +325,29 @@ mod tests {
         let s = parse_smartctl(j).unwrap();
         assert_eq!((s.life_left, s.written), (Some(93), Some(1_024_000)));
         assert_eq!(s.health(), Health::Good);
+    }
+
+    /// Verbatim 18a5:0408 bridge: only `-d sat,12` works, the default ends with exit code 2.
+    #[test]
+    fn retries_with_12_byte_commands() {
+        use std::os::unix::fs::PermissionsExt;
+        let fake = std::env::temp_dir().join(format!("kaptan-fake-smartctl-{}", std::process::id()));
+        let run = |body: &str| {
+            std::fs::write(&fake, format!("#!/bin/sh\n{body}\n")).unwrap();
+            std::fs::set_permissions(&fake, std::fs::Permissions::from_mode(0o755)).unwrap();
+            exec("/bin/sh", &["-c", READ_SCRIPT, "sh", fake.to_str().unwrap(), "/dev/sdx"]).unwrap()
+        };
+        let good = r#"{"smart_status":{"passed":true},"power_on_time":{"hours":5319},"power_cycle_count":3482,"temperature":{"current":28}}"#;
+        let silent = r#"{"smartctl":{"exit_status":2},"device":{"name":"/dev/sdx"}}"#;
+
+        let bridge = run(&format!("if [ \"$1 $2\" = \"-d sat,12\" ]; then echo '{good}'; exit 4; fi; echo '{silent}'; exit 2"));
+        assert_eq!(parse_smartctl(&bridge).unwrap().power_on_hours, Some(5319));
+        // a worn disk also exits with a code, but needs no retry
+        let direct = run(&format!("[ \"$1\" = -d ] && exit 1; echo '{good}'; exit 64"));
+        assert!(parse_smartctl(&direct).is_ok());
+        let dead = run(&format!("echo '{silent}'; exit 2"));
+        assert_eq!(parse_smartctl(&dead).unwrap_err(), "");
+        std::fs::remove_file(&fake).unwrap();
     }
 
     #[test]

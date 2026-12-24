@@ -363,6 +363,9 @@ msgstr "വലുത് (>)"
 msgid "Group"
 msgstr "കൂട്ടം"
 
+msgid "Hard disks do not report their remaining life. The estimate uses the maker's scores for hours in use and head loads; it does not predict a sudden failure."
+msgstr ""
+
 msgid "Hardware Details"
 msgstr ""
 
@@ -594,6 +597,9 @@ msgstr "ഒന്നുമില്ല"
 msgid "Not mounted"
 msgstr "മൗണ്ട് ചെയ്തിട്ടില്ല"
 
+msgid "Not reported by this disk"
+msgstr ""
+
 msgid "Nothing selected."
 msgstr "ഒന്നും തിരഞ്ഞെടുത്തിട്ടില്ല."
 
@@ -694,6 +700,9 @@ msgid "Regular expression"
 msgstr "റെഗുലർ എക്സ്പ്രഷൻ"
 
 msgid "Remaining life"
+msgstr ""
+
+msgid "Remaining life (estimate)"
 msgstr ""
 
 msgid "Remove"

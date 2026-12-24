@@ -363,6 +363,9 @@ msgstr "Handiagoa (>)"
 msgid "Group"
 msgstr "Taldea"
 
+msgid "Hard disks do not report their remaining life. The estimate uses the maker's scores for hours in use and head loads; it does not predict a sudden failure."
+msgstr ""
+
 msgid "Hardware Details"
 msgstr ""
 
@@ -594,6 +597,9 @@ msgstr "Bat ere ez"
 msgid "Not mounted"
 msgstr "Muntatu gabe"
 
+msgid "Not reported by this disk"
+msgstr ""
+
 msgid "Nothing selected."
 msgstr "Ez dago ezer hautatuta."
 
@@ -694,6 +700,9 @@ msgid "Regular expression"
 msgstr "Adierazpen erregularra"
 
 msgid "Remaining life"
+msgstr ""
+
+msgid "Remaining life (estimate)"
 msgstr ""
 
 msgid "Remove"

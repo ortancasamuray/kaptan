@@ -298,6 +298,15 @@ fn disk_section(d: &BlockDisk, info: Option<Smart>) -> Section {
         if let Some(l) = sm.life_left {
             s.level(tr("Remaining life"), format!("{l}%"), if l <= 10 { Level::Caution } else { Level::Good });
         }
+        if sm.life_left.is_none() && (sm.rpm.is_some() || d.kind == "HDD") {
+            match sm.wear_score {
+                Some(l) => {
+                    s.level(tr("Remaining life (estimate)"), format!("{l}%"), if l <= 10 { Level::Caution } else { Level::Good });
+                    s.note = tr("Hard disks do not report their remaining life. The estimate uses the maker's scores for hours in use and head loads; it does not predict a sudden failure.");
+                }
+                None => s.row(tr("Remaining life"), tr("Not reported by this disk")),
+            }
+        }
         s.opt(tr("Time in use"), sm.power_on_hours, hours_text);
         s.opt(tr("Times switched on"), sm.power_cycles, |n| n.to_string());
         // Rated maximum is about 60 °C for hard disks, 70 °C and up for SSDs.

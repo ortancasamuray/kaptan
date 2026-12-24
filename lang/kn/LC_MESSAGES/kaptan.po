@@ -363,6 +363,9 @@ msgstr "ದೊಡ್ಡದು (>)"
 msgid "Group"
 msgstr "ಗುಂಪು"
 
+msgid "Hard disks do not report their remaining life. The estimate uses the maker's scores for hours in use and head loads; it does not predict a sudden failure."
+msgstr ""
+
 msgid "Hardware Details"
 msgstr ""
 
@@ -594,6 +597,9 @@ msgstr "ಯಾವುದೂ ಇಲ್ಲ"
 msgid "Not mounted"
 msgstr "ಮೌಂಟ್ ಆಗಿಲ್ಲ"
 
+msgid "Not reported by this disk"
+msgstr ""
+
 msgid "Nothing selected."
 msgstr "ಏನನ್ನೂ ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ."
 
@@ -694,6 +700,9 @@ msgid "Regular expression"
 msgstr "ರೆಗ್ಯುಲರ್ ಎಕ್ಸ್‌ಪ್ರೆಶನ್"
 
 msgid "Remaining life"
+msgstr ""
+
+msgid "Remaining life (estimate)"
 msgstr ""
 
 msgid "Remove"

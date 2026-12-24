@@ -363,6 +363,9 @@ msgstr "Büyük (>)"
 msgid "Group"
 msgstr "Grup"
 
+msgid "Hard disks do not report their remaining life. The estimate uses the maker's scores for hours in use and head loads; it does not predict a sudden failure."
+msgstr "Sabit diskler kalan ömrünü bildirmez. Tahmin, üreticinin çalışma süresi ve kafa yükleme puanlarına dayanır; ani bir arızayı öngörmez."
+
 msgid "Hardware Details"
 msgstr "Donanım Ayrıntıları"
 
@@ -594,6 +597,9 @@ msgstr "Yok"
 msgid "Not mounted"
 msgstr "Bağlı değil"
 
+msgid "Not reported by this disk"
+msgstr "Bu disk bildirmiyor"
+
 msgid "Nothing selected."
 msgstr "Hiçbir şey seçilmedi."
 
@@ -695,6 +701,9 @@ msgstr "Düzenli ifade"
 
 msgid "Remaining life"
 msgstr "Kalan ömür"
+
+msgid "Remaining life (estimate)"
+msgstr "Kalan ömür (tahmini)"
 
 msgid "Remove"
 msgstr "Kaldır"

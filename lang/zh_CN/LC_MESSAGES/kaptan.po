@@ -363,6 +363,9 @@ msgstr "大于 (>)"
 msgid "Group"
 msgstr "群组"
 
+msgid "Hard disks do not report their remaining life. The estimate uses the maker's scores for hours in use and head loads; it does not predict a sudden failure."
+msgstr ""
+
 msgid "Hardware Details"
 msgstr ""
 
@@ -594,6 +597,9 @@ msgstr "无"
 msgid "Not mounted"
 msgstr "未挂载"
 
+msgid "Not reported by this disk"
+msgstr ""
+
 msgid "Nothing selected."
 msgstr "未选择任何项。"
 
@@ -694,6 +700,9 @@ msgid "Regular expression"
 msgstr "正则表达式"
 
 msgid "Remaining life"
+msgstr ""
+
+msgid "Remaining life (estimate)"
 msgstr ""
 
 msgid "Remove"

@@ -363,6 +363,9 @@ msgstr "Mai grand (>)"
 msgid "Group"
 msgstr "Grop"
 
+msgid "Hard disks do not report their remaining life. The estimate uses the maker's scores for hours in use and head loads; it does not predict a sudden failure."
+msgstr ""
+
 msgid "Hardware Details"
 msgstr ""
 
@@ -594,6 +597,9 @@ msgstr "Cap"
 msgid "Not mounted"
 msgstr "Pas montat"
 
+msgid "Not reported by this disk"
+msgstr ""
+
 msgid "Nothing selected."
 msgstr "Res es pas seleccionat."
 
@@ -694,6 +700,9 @@ msgid "Regular expression"
 msgstr "Expression regulara"
 
 msgid "Remaining life"
+msgstr ""
+
+msgid "Remaining life (estimate)"
 msgstr ""
 
 msgid "Remove"

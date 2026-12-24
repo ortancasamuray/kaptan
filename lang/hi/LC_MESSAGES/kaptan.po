@@ -363,6 +363,9 @@ msgstr "बड़ा (>)"
 msgid "Group"
 msgstr "समूह"
 
+msgid "Hard disks do not report their remaining life. The estimate uses the maker's scores for hours in use and head loads; it does not predict a sudden failure."
+msgstr ""
+
 msgid "Hardware Details"
 msgstr ""
 
@@ -594,6 +597,9 @@ msgstr "कोई नहीं"
 msgid "Not mounted"
 msgstr "माउंट नहीं है"
 
+msgid "Not reported by this disk"
+msgstr ""
+
 msgid "Nothing selected."
 msgstr "कुछ भी चयनित नहीं है।"
 
@@ -694,6 +700,9 @@ msgid "Regular expression"
 msgstr "रेगुलर एक्सप्रेशन"
 
 msgid "Remaining life"
+msgstr ""
+
+msgid "Remaining life (estimate)"
 msgstr ""
 
 msgid "Remove"
