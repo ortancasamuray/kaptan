@@ -1,3 +1,12 @@
+kaptan (0.1.4-1) unstable; urgency=medium
+
+  * Dashboard: clicking the CPU, MEMORY or GPU gauge opens hardware details
+    (processor, mainboard, memory modules, disks, graphics cards).
+  * Disks: health, remaining SSD life, hours in use, serial number and error
+    counts. Disks in USB enclosures need smartmontools and a password.
+
+ -- os <4129330+ortancasamuray@users.noreply.github.com>  Thu, 24 Dec 2026 22:01:20 +0300
+
 kaptan (0.1.3-1) unstable; urgency=medium
 
   * About: links to the GitHub project and www.anadolupanteri.org.tr;
