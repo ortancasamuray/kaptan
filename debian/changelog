@@ -1,3 +1,11 @@
+kaptan (0.1.5-1) unstable; urgency=medium
+
+  * Disks: read the health data of disks behind USB bridges that only accept
+    12-byte SMART commands (e.g. Verbatim Store 'n' Go).
+  * Hard disks: estimated remaining life from the maker's wear scores.
+
+ -- os <4129330+ortancasamuray@users.noreply.github.com>  Thu, 24 Dec 2026 22:09:31 +0300
+
 kaptan (0.1.4-1) unstable; urgency=medium
 
   * Dashboard: clicking the CPU, MEMORY or GPU gauge opens hardware details

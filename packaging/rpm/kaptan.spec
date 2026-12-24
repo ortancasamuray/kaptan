@@ -4,7 +4,7 @@
 #                        (packaging/build-packages.sh does this with target/release/kaptan)
 
 Name:           kaptan
-Version:        0.1.4
+Version:        0.1.5
 Release:        1%{?dist}
 Summary:        Linux system optimizer and monitor (Rust port of Stacer)
 License:        GPL-3.0-or-later
@@ -77,6 +77,10 @@ install -Dm644 LICENSE                 %{buildroot}%{_licensedir}/%{name}/LICENS
 %{_mandir}/man1/kaptan.1*
 
 %changelog
+* Thu Dec 24 2026 os <4129330+ortancasamuray@users.noreply.github.com> - 0.1.5-1
+- Health data of disks behind USB bridges that need 12-byte commands.
+- Estimated remaining life of hard disks.
+
 * Thu Dec 24 2026 os <4129330+ortancasamuray@users.noreply.github.com> - 0.1.4-1
 - Dashboard gauges open hardware details: processor, mainboard, memory
   modules, graphics cards, disk health, hours in use and serial numbers.
